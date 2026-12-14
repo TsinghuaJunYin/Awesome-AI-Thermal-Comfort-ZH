@@ -1,0 +1,3256 @@
+[
+  {
+    "id": "scenario-calibrated-discomfort-2026-protocol",
+    "paper_id": "scenario-calibrated-discomfort-2026",
+    "resource_type": "研究协议",
+    "task": "建筑分组与地理留出下的情境热不适分类",
+    "input": "环境与运行情境字段",
+    "output": "热不适概率与决策阈值",
+    "scale": "20078 records",
+    "unit": "records",
+    "quantities": [
+      {
+        "unit": "records",
+        "value": 20078
+      }
+    ],
+    "origin": "ASHRAE DBII，411建筑/AC、MM、NV运行模式",
+    "annotation": "",
+    "train_validation_test_split": "Five-fold building grouping; strict geographical holdout separately",
+    "generalization_split": "",
+    "leakage_control": "Training-fold-only model development, calibration and threshold selection",
+    "metrics": "Balanced accuracy; calibration; geographical holdout",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-11-15",
+    "official_url": "https://doi.org/10.1016/j.scs.2026.108061",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.scs.2026.108061",
+    "reported_results": "Balanced accuracy 0.695 building-grouped; 0.540 strict geographical holdout",
+    "protocol_notes": "20,078条记录采用建筑分组五折评价，建筑留出BAcc为0.695，严格地理留出为0.540。校准、阈值和模型选择在训练折内进行，运行模式与地区分别构成泛化轴。",
+    "comparison_design": "20,078条记录采用建筑分组五折评价，建筑留出BAcc为0.695，严格地理留出为0.540。校准、阈值和模型选择在训练折内进行，运行模式与地区分别构成泛化轴。"
+  },
+  {
+    "id": "agentic-dcr-cohort-comfort-2026-protocol",
+    "paper_id": "agentic-dcr-cohort-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "稀疏热舒适数据的群体检索与概率决策支持",
+    "input": "查询条件与数据库群体",
+    "output": "检索群体的TSV概率质量函数；非独立个体真值预测",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "跨气候/楼宇群体的数据库查询案例",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Cohort TSV probability distribution; retrieval coverage",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-10-01",
+    "official_url": "https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115106",
+    "reported_results": "",
+    "protocol_notes": "恢复群体不等于预测特定个人；原文明确节能示例来自能耗敏感性代理，非建筑性能仿真或现场验证。非空检索也不保证样本充分或代理适切。",
+    "comparison_design": "固定群体最低规模，比较严格检索与逐步放松，量化群体偏移及分布质量。"
+  },
+  {
+    "id": "fedel-host-evaluation-comfort-2026-protocol",
+    "paper_id": "fedel-host-evaluation-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "本地少数据下的主机特定联邦聚合",
+    "input": "本地主机标签及外部客户端更新",
+    "output": "目标主机热舒适反应预测",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "中国热舒适数据，7机构/异质气候与楼型来源",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Host forecast error; target-label budget; communication",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-07",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.117022",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.117022",
+    "reported_results": "",
+    "protocol_notes": "目标主机用自身数据评价外部客户端更新。比较可固定主机标签量、客户端组成与通信轮数，分别报告本地模型、协作模型及新个体或新楼测试的结果。",
+    "comparison_design": "目标主机用自身数据评价外部客户端更新。比较可固定主机标签量、客户端组成与通信轮数，分别报告本地模型、协作模型及新个体或新楼测试的结果。"
+  },
+  {
+    "id": "rgb-pose-clothing-preference-2026-protocol",
+    "paper_id": "rgb-pose-clothing-preference-2026",
+    "resource_type": "研究协议",
+    "task": "RGB行为与服装辅助的跨人员热偏好分类",
+    "input": "RGB姿态、服装、温度与湿度",
+    "output": "偏暖、保持不变、偏凉三类TPV",
+    "scale": "38 participants; 90 experiment minutes",
+    "unit": "participants; experiment minutes",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 38
+      },
+      {
+        "unit": "experiment minutes",
+        "value": 90
+      }
+    ],
+    "origin": "UIUC单办公室受控非稳态实验",
+    "annotation": "",
+    "train_validation_test_split": "LOSO reported; expanded samples grouped by original vote for comparison",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Weighted F1; AUC; LOSO",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114321",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114321",
+    "reported_results": "Weighted F1 0.878; AUC 0.92",
+    "protocol_notes": "冬季单办公室38人的90分钟实验按LOSO评价三类热偏好，报告weighted F1为87.8%、AUC为0.92。投票事件、独立人员、服装识别和姿态提取各自记录，跨季节与建筑测试单列。",
+    "comparison_design": "冬季单办公室38人的90分钟实验按LOSO评价三类热偏好，报告weighted F1为87.8%、AUC为0.92。投票事件、独立人员、服装识别和姿态提取各自记录，跨季节与建筑测试单列。"
+  },
+  {
+    "id": "ordinal-risk-comfort-2026-protocol",
+    "paper_id": "ordinal-risk-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "有序热感觉概率分布预测",
+    "input": "舒适语料输入与七级TSV",
+    "output": "七级TSV概率及尾部风险",
+    "scale": "7 TSV levels",
+    "unit": "TSV levels",
+    "quantities": [
+      {
+        "unit": "TSV levels",
+        "value": 7
+      }
+    ],
+    "origin": "ASHRAE DBII及中国现场语料",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Ordinal error; probability calibration; cross-corpus performance",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-05",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114426",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114426",
+    "reported_results": "",
+    "protocol_notes": "七级TSV的类概率、误差距离与校准分别评价。跨语料比较可固定训练标签与类别代价，在独立校准集上选择阈值，并观察相邻错误和远距离错误的分布。",
+    "comparison_design": "七级TSV的类概率、误差距离与校准分别评价。跨语料比较可固定训练标签与类别代价，在独立校准集上选择阈值，并观察相邻错误和远距离错误的分布。"
+  },
+  {
+    "id": "vlm-met-clo-synthetic-2026-protocol",
+    "paper_id": "vlm-met-clo-synthetic-2026",
+    "resource_type": "研究协议",
+    "task": "视觉估计PMV个人输入MET/CLO",
+    "input": "合成住户视频",
+    "output": "代谢率与服装热阻专家标注",
+    "scale": "2250 synthetic_videos",
+    "unit": "synthetic_videos",
+    "quantities": [
+      {
+        "unit": "synthetic_videos",
+        "value": 2250
+      }
+    ],
+    "origin": "UE5合成数字人体视频",
+    "annotation": "Expert parameters in synthetic UE5 videos",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "MET/CLO estimation; inference latency",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-04",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114408",
+    "reported_results": "",
+    "protocol_notes": "合成专家标注不等于真实代谢测量；MET/CLO估计误差不能直接当人体舒适预测效果，真实建筑迁移另需验证。",
+    "comparison_design": "在对齐感知条件下，将合成参数标签与独立真实人体参数估计测试配对。"
+  },
+  {
+    "id": "preprocessing-factorial-kitchen-2026-protocol",
+    "paper_id": "preprocessing-factorial-kitchen-2026",
+    "resource_type": "研究协议",
+    "task": "预处理方法及执行次序的因子比较",
+    "input": "特征丰富的厨房实验记录",
+    "output": "特征丰富的热舒适/感觉预测",
+    "scale": "12 adult participants; 672 preprocessing configurations",
+    "unit": "adult participants; preprocessing configurations",
+    "quantities": [
+      {
+        "unit": "adult participants",
+        "value": 12
+      },
+      {
+        "unit": "preprocessing configurations",
+        "value": 672
+      }
+    ],
+    "origin": "重庆单住宅夏季厨房实验，12名成人/可穿戴降温条件",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Prediction performance; pipeline sensitivity; independent test",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-03-15",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.115771",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.115771",
+    "reported_results": "",
+    "protocol_notes": "单个夏季厨房数据集来自12名成人，672项配置属于预处理搜索。比较可在训练折内选择平衡、缩放、特征约简及顺序，保留独立测试，并逐模型报告配置敏感性。",
+    "comparison_design": "单个夏季厨房数据集来自12名成人，672项配置属于预处理搜索。比较可在训练折内选择平衡、缩放、特征约简及顺序，保留独立测试，并逐模型报告配置敏感性。"
+  },
+  {
+    "id": "ordinal-cost-deep-comfort-2026-protocol",
+    "paper_id": "ordinal-cost-deep-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "累积二分类与代价敏感的有序TSV学习",
+    "input": "实验与办公室舒适特征",
+    "output": "有序TSV类别及不均衡类别表现",
+    "scale": "1954 experimental records; 12 experimental variables; 4314 office records; 13 office variables",
+    "unit": "experimental records; experimental variables; office records; office variables",
+    "quantities": [
+      {
+        "unit": "experimental records",
+        "value": 1954
+      },
+      {
+        "unit": "experimental variables",
+        "value": 12
+      },
+      {
+        "unit": "office records",
+        "value": 4314
+      },
+      {
+        "unit": "office variables",
+        "value": 13
+      }
+    ],
+    "origin": "新加坡实验数据/中国CTCD办公子集",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Ordinal error; calibration; class-sensitive performance",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-03-01",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.115654",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.115654",
+    "reported_results": "",
+    "protocol_notes": "实验数据1954条/12变量与办公子集4314条/13变量分别列账。比较可固定标签编码，联合评价累积二分类、类别代价和概率校准，同时记录逐人的误差与远距离错判。",
+    "comparison_design": "实验数据1954条/12变量与办公子集4314条/13变量分别列账。比较可固定标签编码，联合评价累积二分类、类别代价和概率校准，同时记录逐人的误差与远距离错判。"
+  },
+  {
+    "id": "smat-multisource-2026-protocol",
+    "paper_id": "smat-multisource-2026",
+    "resource_type": "研究协议",
+    "task": "无目标主观标签的跨个体热偏好适应",
+    "input": "穿戴与环境数据、无标签目标观测",
+    "output": "更冷/保持/更暖的热偏好",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "16人现场数据；另有12人气候室数据评价",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Target-person error; unlabeled-data budget; adaptation cost",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2025.116718",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.116718",
+    "reported_results": "",
+    "protocol_notes": "适应阶段使用目标个体的无标签数据。可分别记录无标签时长、源个体选择与更新成本，以同一目标轨迹比较源模型、选择性对齐及目标适应，现场和气候室各自评价。",
+    "comparison_design": "适应阶段使用目标个体的无标签数据。可分别记录无标签时长、源个体选择与更新成本，以同一目标轨迹比较源模型、选择性对齐及目标适应，现场和气候室各自评价。"
+  },
+  {
+    "id": "facial-occlusion-comfort-2025-protocol",
+    "paper_id": "facial-occlusion-comfort-2025",
+    "resource_type": "研究协议",
+    "task": "口罩/眼镜遮挡下的视觉热反应预测",
+    "input": "遮挡面部与红外观测",
+    "output": "热感觉、满意、偏好及可接受性分别预测",
+    "scale": "28 participants; 4 occlusion_conditions; 3029 cleaned_samples; 21 training_participants; 5 validation_participants; 2 test_participants",
+    "unit": "participants; occlusion_conditions; cleaned_samples; training_participants; validation_participants; test_participants",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 28
+      },
+      {
+        "unit": "occlusion_conditions",
+        "value": 4
+      },
+      {
+        "unit": "cleaned_samples",
+        "value": 3029
+      },
+      {
+        "unit": "training_participants",
+        "value": 21
+      },
+      {
+        "unit": "validation_participants",
+        "value": 5
+      },
+      {
+        "unit": "test_participants",
+        "value": 2
+      }
+    ],
+    "origin": "28人办公实验、四种面部遮挡",
+    "annotation": "",
+    "train_validation_test_split": "21/5/2 participant train/validation/test",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Detection; original combined recognition/classification score",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "首次上线: 2025-03-04 · 发表／会期: 2025-05",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.115566",
+    "reported_results": "",
+    "protocol_notes": "研究定义的总体成绩组合识别与分类结果；须保留原指标公式，不能直接与标准accuracy或F1混排；实验人群/房间外泛化待检验。",
+    "comparison_design": "将每次采集贯穿检测和预测，按人报告覆盖率及成功提取后的分类。"
+  },
+  {
+    "id": "generalized-cct-comfort-2024-protocol",
+    "paper_id": "generalized-cct-comfort-2024",
+    "resource_type": "研究协议",
+    "task": "整人/整组留出的热图泛化预测",
+    "input": "热像图",
+    "output": "冷/中性/暖三类热感觉",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "含戴口罩与不戴口罩的热图实验",
+    "annotation": "",
+    "train_validation_test_split": "LOSO and LOGO",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "LOSO; LOGO thermal sensation prediction",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2024-12",
+    "official_url": "https://github.com/Gbouna/Generalized-Thermal-Comfort-Model",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2024.112118",
+    "reported_results": "",
+    "protocol_notes": "LOSO与LOGO明确测试对象；口罩条件按真实人员身份分组，并记录设备、房间及采集覆盖。",
+    "comparison_design": "对齐人员及口罩条件划分，在同一成像设备下比较采集覆盖。"
+  },
+  {
+    "id": "ashrae-db2-2018-protocol",
+    "paper_id": "ashrae-db2-2018",
+    "resource_type": "研究协议",
+    "task": "环境—主观反应配对数据基础",
+    "input": "现场环境测量与同期投票",
+    "output": "主观热反应及配对环境变量",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "全球建筑现场研究",
+    "annotation": "Contemporaneous subjective thermal responses paired with field measurements",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Field thermal votes and environmental measurements",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2018-09",
+    "official_url": "https://github.com/CenterForTheBuiltEnvironment/ashrae-db-II",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2018.06.022",
+    "reported_results": "",
+    "protocol_notes": "数据行数不等于人数/建筑数；历史论文与更新版本不能混用，缺失值及来源研究差异会影响机器学习划分和结论。",
+    "comparison_design": "按来源研究、建筑、人员及投票事件分组，保留缺失模式与数据库版本。"
+  },
+  {
+    "id": "rgb-perfusion-thermoregulation-2018-protocol",
+    "paper_id": "rgb-perfusion-thermoregulation-2018",
+    "resource_type": "研究协议",
+    "task": "RGB面部血流变化的热调节状态感知",
+    "input": "RGB面部视频",
+    "output": "热调节状态指征；非直接七级TSV预测",
+    "scale": "21 participants; 2 temperature_conditions; 18 salient_cases; 16 successful_salient_cases",
+    "unit": "participants; temperature_conditions; salient_cases; successful_salient_cases",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 21
+      },
+      {
+        "unit": "temperature_conditions",
+        "value": 2
+      },
+      {
+        "unit": "salient_cases",
+        "value": 18
+      },
+      {
+        "unit": "successful_salient_cases",
+        "value": 16
+      }
+    ],
+    "origin": "低/高温受控实验，21名参与者",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Case-based thermoregulatory interpretation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2018-06-15",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.apenergy.2018.02.049",
+    "reported_results": "16 successful among 18 salient cases; 21 participants overall",
+    "protocol_notes": "21人在20°C和30°C条件下的可行性研究；16/18显著案例成功所得89%并非七级TSV分类准确率，未覆盖整个室内温度连续范围。",
+    "comparison_design": "报告信号提取及主观预测时，同时保留全部人员和温度工况的分母。"
+  },
+  {
+    "id": "hmm-ir-comfort-2018-protocol",
+    "paper_id": "hmm-ir-comfort-2018",
+    "resource_type": "研究协议",
+    "task": "基于面部局部皮温序列的个人不适状态估计",
+    "input": "四路面部红外点温度序列",
+    "output": "三合并热舒适状态；重点评价不适检出",
+    "scale": "10 participants; 4 office_days; 457 votes; 4 infrared_point_sensors",
+    "unit": "participants; office_days; votes; infrared_point_sensors",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 10
+      },
+      {
+        "unit": "office_days",
+        "value": 4
+      },
+      {
+        "unit": "votes",
+        "value": 457
+      },
+      {
+        "unit": "infrared_point_sensors",
+        "value": 4
+      }
+    ],
+    "origin": "洛杉矶大学共享办公室，10人四天实验",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Discomfort specificity; three-state interpretation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2018-02",
+    "official_url": "https://escholarship.org/uc/item/5xd3h77n",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.apenergy.2017.11.021",
+    "reported_results": "",
+    "protocol_notes": "10人四天、457次投票来自单办公室，四路眼镜架红外点测温形成时间序列。分别评价不适检出与三状态判别；在未来日期或新人测试前固定发射及转移参数，并记录个人校准观测与预测覆盖。",
+    "comparison_design": "10人四天、457次投票来自单办公室，四路眼镜架红外点测温形成时间序列。分别评价不适检出与三状态判别；在未来日期或新人测试前固定发射及转移参数，并记录个人校准观测与预测覆盖。"
+  },
+  {
+    "id": "physiology-subject-baseline-2026-protocol",
+    "paper_id": "physiology-subject-baseline-2026",
+    "resource_type": "研究协议",
+    "task": "多模态生理特征的个体基线校正",
+    "input": "EEG、ECG、EDA及个人中性基线",
+    "output": "TSV、TCV、TPV分别建模",
+    "scale": "24 participants; 5 temperature settings",
+    "unit": "participants; temperature settings",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 24
+      },
+      {
+        "unit": "temperature settings",
+        "value": 5
+      }
+    ],
+    "origin": "沈阳长期居民，24名健康大学生、五档室内温度",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TSV/TCV/TPV associations; baseline calibration budget",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-09",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114914",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114914",
+    "reported_results": "",
+    "protocol_notes": "24名受试者在15–27°C的五档温度下接受测量，个人中性静息基线用于构造Δ特征。TSV、TCV和TPV分别分析，比较可同时计入基线采集时间和新个体校准预算。",
+    "comparison_design": "24名受试者在15–27°C的五档温度下接受测量，个人中性静息基线用于构造Δ特征。TSV、TCV和TPV分别分析，比较可同时计入基线采集时间和新个体校准预算。"
+  },
+  {
+    "id": "dynamic-multimodal-crosssubject-2026-protocol",
+    "paper_id": "dynamic-multimodal-crosssubject-2026",
+    "resource_type": "研究协议",
+    "task": "动态温度下的跨人多模态预测",
+    "input": "全身红外图像与环境温度",
+    "output": "热感觉与热舒适投票",
+    "scale": "2005 paired samples",
+    "unit": "paired samples",
+    "quantities": [
+      {
+        "unit": "paired samples",
+        "value": 2005
+      }
+    ],
+    "origin": "冬季气候室，温度阶跃与渐变",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Cross-subject prediction; modality/fusion ablation; transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-10-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115092",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115092",
+    "reported_results": "",
+    "protocol_notes": "2005组配对样本来自冬季动态气候室实验。比较可按整人留出固定阶跃和渐变轨迹，分解图像表示、环境输入与融合模块，并单列季节、相机和场景迁移。",
+    "comparison_design": "2005组配对样本来自冬季动态气候室实验。比较可按整人留出固定阶跃和渐变轨迹，分解图像表示、环境输入与融合模块，并单列季节、相机和场景迁移。"
+  },
+  {
+    "id": "wearable-personal-field-2019-protocol",
+    "paper_id": "wearable-personal-field-2019",
+    "resource_type": "研究协议",
+    "task": "日常活动中的穿戴个人热偏好建模",
+    "input": "皮温、心率、环境及反馈",
+    "output": "个人热偏好",
+    "scale": "14 participants; 2 minimum_weeks; 4 maximum_weeks",
+    "unit": "participants; minimum_weeks; maximum_weeks",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 14
+      },
+      {
+        "unit": "minimum_weeks",
+        "value": 2
+      },
+      {
+        "unit": "maximum_weeks",
+        "value": 4
+      }
+    ],
+    "origin": "14名成人，每天至少20小时、持续2–4周",
+    "annotation": "",
+    "train_validation_test_split": "Repeated within-person cross-validation",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Personal preference; feedback learning curves",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "首次上线: 2019-07-18 · 发表／会期: 2019-09",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2019.106281",
+    "reported_results": "",
+    "protocol_notes": "原文采用重复交叉验证；个人数据内部表现不同于新使用者或未来整段时序测试，实验级穿戴设备成本也需计入。",
+    "comparison_design": "固定反馈及传感预算，比较同人重复交叉验证与完整未来时段。"
+  },
+  {
+    "id": "active-transfer-comfort-2024-protocol",
+    "paper_id": "active-transfer-comfort-2024",
+    "resource_type": "研究协议",
+    "task": "有限目标反馈下的主动迁移",
+    "input": "预训练数据与选定目标反馈",
+    "output": "热偏好、热可接受性、空气流动偏好",
+    "scale": "9.8 target_feedback_percent; 2 approximate_training_votes_per_person; 10 random_test_observations_per_person",
+    "unit": "target_feedback_percent; approximate_training_votes_per_person; random_test_observations_per_person",
+    "quantities": [
+      {
+        "unit": "target_feedback_percent",
+        "value": 9.8
+      },
+      {
+        "unit": "approximate_training_votes_per_person",
+        "value": 2,
+        "precision": "approximate"
+      },
+      {
+        "unit": "random_test_observations_per_person",
+        "value": 10
+      }
+    ],
+    "origin": "ASHRAE DBII到新加坡BCA Testbed，58名参与者",
+    "annotation": "",
+    "train_validation_test_split": "Ten random test observations per person; about two training votes per person",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Preference accuracy; acceptability; air-movement preference",
+    "baseline_protocol": "",
+    "budget": "9.8% target feedback; about two training observations per person",
+    "version_date": "首次上线: 2024-07-03 · 发表／会期: 2024-09-15",
+    "official_url": "https://github.com/ideas-lab-nus/ComfortPredict-ActiveTL/tree/main/data",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2024.114507",
+    "reported_results": "Preference accuracy 0.668; full-data reference 0.675",
+    "protocol_notes": "每人随机留出10条测试，9.8%约为每人两条训练反馈、AC/NV各一条；这是同人目标适应，不能解读为整人留出或零反馈预测。",
+    "comparison_design": "对齐总反馈和空调、自然通风覆盖，比较随机及主动问询，再加未来时段测试。"
+  },
+  {
+    "id": "ltpref-bounce-dialogue-2026-protocol",
+    "paper_id": "ltpref-bounce-dialogue-2026",
+    "resource_type": "研究协议",
+    "task": "低认知负担的个人热偏好问询",
+    "input": "对话与主动问题",
+    "output": "个人中性温度、敏感度及舒适区间",
+    "scale": "1680 simulations; 15 human participants",
+    "unit": "simulations; human participants",
+    "quantities": [
+      {
+        "unit": "simulations",
+        "value": 1680
+      },
+      {
+        "unit": "human participants",
+        "value": 15
+      }
+    ],
+    "origin": "大规模模拟与15人受控气候室实验",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Parameter estimation; uncertainty; interaction rounds; user effort",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114586",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114586",
+    "reported_results": "",
+    "protocol_notes": "1680组模拟与15名真人的受控实验分别报告，约四轮收敛属于模拟问询结果。比较可固定交互轮数与反馈时间，联合评价中性温度、敏感度、不确定性和用户负担。",
+    "comparison_design": "1680组模拟与15名真人的受控实验分别报告，约四轮收敛属于模拟问询结果。比较可固定交互轮数与反馈时间，联合评价中性温度、敏感度、不确定性和用户负担。"
+  },
+  {
+    "id": "facial-landmark-gat-2026-protocol",
+    "paper_id": "facial-landmark-gat-2026",
+    "resource_type": "研究协议",
+    "task": "面部红外关键点图的可解释四类预测",
+    "input": "面部热关键点、姿态与全局特征",
+    "output": "四类热感觉",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "受控人体实验与距离、头部姿态变化",
+    "annotation": "",
+    "train_validation_test_split": "Mixed samples and LOSO separately",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy by split; detection/landmark coverage; end-to-end performance",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-12-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115349",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115349",
+    "reported_results": "Four-class accuracy 0.97 mixed; 0.69 LOSO; XGBoost 0.61 LOSO",
+    "protocol_notes": "混合样本准确率0.97与整人留出0.69对应两种划分。比较可保留相同人员和帧集合，把检测、关键点定位与分类三个阶段的成功率和误差分开，联报完整管线结果。",
+    "comparison_design": "混合样本准确率0.97与整人留出0.69对应两种划分。比较可保留相同人员和帧集合，把检测、关键点定位与分类三个阶段的成功率和误差分开，联报完整管线结果。"
+  },
+  {
+    "id": "feature-sensor-configuration-2026-protocol",
+    "paper_id": "feature-sensor-configuration-2026",
+    "resource_type": "研究协议",
+    "task": "热感觉特征选择到传感配置",
+    "input": "完整办公案例的环境与个人字段",
+    "output": "整数七级TSV与传感组合",
+    "scale": "1900 approximate complete-case samples",
+    "unit": "approximate complete-case samples",
+    "quantities": [
+      {
+        "unit": "approximate complete-case samples",
+        "value": 1900
+      }
+    ],
+    "origin": "约1900条完整空调办公记录，主要来自美洲与大洋洲",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Subset prediction performance; coverage; sensing cost",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-05-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114510",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114510",
+    "reported_results": "Analytic complete-office-subset accuracy 84.51%",
+    "protocol_notes": "完整案例筛选得到约1900条空调办公样本，84.51%对应这一子集。比较可在固定传感器位置下改变启停组合，同时记录样本覆盖、采集成本与预测性能。",
+    "comparison_design": "完整案例筛选得到约1900条空调办公样本，84.51%对应这一子集。比较可在固定传感器位置下改变启停组合，同时记录样本覆盖、采集成本与预测性能。"
+  },
+  {
+    "id": "wearable-sixmonth-field-2022-protocol",
+    "paper_id": "wearable-sixmonth-field-2022",
+    "resource_type": "研究协议",
+    "task": "六个月现场个人热偏好建模",
+    "input": "穿戴、环境及即时问卷",
+    "output": "个人热偏好及反馈量曲线",
+    "scale": "20 participants; 180 observation_days; 7 model_families",
+    "unit": "participants; observation_days; model_families",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 20
+      },
+      {
+        "unit": "observation_days",
+        "value": 180
+      },
+      {
+        "unit": "model_families",
+        "value": 7
+      }
+    ],
+    "origin": "新加坡20人，住宅与办公室180天",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Personal models; feedback learning curves",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "首次上线: 2022-11-25 · 发表／会期: 2022-11",
+    "official_url": "https://github.com/FedericoTartarini/dorn-longitudinal-tc-study",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1111/ina.13160",
+    "reported_results": "",
+    "protocol_notes": "同人模型的数据量曲线不保证新人的相同需求；长期采集也不自动等于训练在先、未来整段留出的部署验证。",
+    "comparison_design": "设定部署日训练截止点，按人员重采样评价未来整段表现。"
+  },
+  {
+    "id": "pinn-physiology-proxies-2025-protocol",
+    "paper_id": "pinn-physiology-proxies-2025",
+    "resource_type": "研究协议",
+    "task": "生理代理与物理约束的热感觉建模",
+    "input": "计算生理代理与TSV",
+    "output": "TSV及计算生理中间量",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "计算生理代理及热感觉数据",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TSV; calculated physiological proxies",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2025-11-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.113588",
+    "reported_results": "",
+    "protocol_notes": "计算的生理代理不同于独立人体测量；物理合理性、各误差指标和控制收益分别评价，本文另有正式更正。",
+    "comparison_design": "在同调参预算下配对无约束、计算生理约束及实测生理模型。",
+    "related_publication_url": "https://doi.org/10.1016/j.buildenv.2025.113938"
+  },
+  {
+    "id": "comfortgpt-setpoint-challenges-2026-protocol",
+    "paper_id": "comfortgpt-setpoint-challenges-2026",
+    "resource_type": "研究协议",
+    "task": "未见范围、漂移与少样本的恒温器设定点预测",
+    "input": "恒温器历史及环境情境",
+    "output": "偏好温度设定点",
+    "scale": "10 comparison_algorithm_families",
+    "unit": "comparison_algorithm_families",
+    "quantities": [
+      {
+        "unit": "comparison_algorithm_families",
+        "value": 10
+      }
+    ],
+    "origin": "ECOBEE恒温器使用记录",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Preferred-setpoint prediction",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-02-15",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.116889",
+    "reported_results": "",
+    "protocol_notes": "预测对象为偏好设定点，不能直接当人体TSV或舒适投票；源库十万余用户也不等于逐一完成相同泛化实验。",
+    "comparison_design": "分别测试环境范围外推、时间漂移及少样本适应，并保留恒温器操作情境。"
+  },
+  {
+    "id": "pmvst-office-spatiotemporal-2026-protocol",
+    "paper_id": "pmvst-office-spatiotemporal-2026",
+    "resource_type": "研究协议",
+    "task": "开放办公室的时空环境与舒适预测",
+    "input": "办公环境时序与稀疏位置",
+    "output": "环境参数、空间热图与人体热感觉",
+    "scale": "1 offices",
+    "unit": "offices",
+    "quantities": [
+      {
+        "unit": "offices",
+        "value": 1
+      }
+    ],
+    "origin": "武汉一处开放办公室，全年现场采样",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Environmental R2; subjective classification; PMVst error",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-02-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.114167",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.114167",
+    "reported_results": "",
+    "protocol_notes": "武汉单个开放办公室的全年数据同时支撑时间预测和空间插值。环境参数R²、热感觉分类与PMVst误差分别报告；比较可增加位置留出、时间留出和新人员测试。",
+    "comparison_design": "武汉单个开放办公室的全年数据同时支撑时间预测和空间插值。环境参数R²、热感觉分类与PMVst误差分别报告；比较可增加位置留出、时间留出和新人员测试。"
+  },
+  {
+    "id": "rural-hospital-thermal-visual-2026-protocol",
+    "paper_id": "rural-hospital-thermal-visual-2026",
+    "resource_type": "研究协议",
+    "task": "自然通风医院的多领域舒适预测",
+    "input": "医院环境及建筑特征",
+    "output": "热舒适与视觉舒适分别分类",
+    "scale": "529 field responses",
+    "unit": "field responses",
+    "quantities": [
+      {
+        "unit": "field responses",
+        "value": 529
+      }
+    ],
+    "origin": "孟加拉乡村一所自然通风医院",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Thermal comfort prediction; visual comfort prediction; grouped evaluation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06-25",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114663",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114663",
+    "reported_results": "",
+    "protocol_notes": "孟加拉自然通风乡村医院提供529条现场反馈。热舒适与视觉舒适分别建模和评价，比较可按人员与日期分组，并将特征选择与模型调参限制在训练数据内。",
+    "comparison_design": "孟加拉自然通风乡村医院提供529条现场反馈。热舒适与视觉舒适分别建模和评价，比较可按人员与日期分组，并将特征选择与模型调参限制在训练数据内。"
+  },
+  {
+    "id": "streetscape-visual-perception-2026-protocol",
+    "paper_id": "streetscape-visual-perception-2026",
+    "resource_type": "研究协议",
+    "task": "街景图像的主观热感受建模",
+    "input": "选定街景、热像及人体评分",
+    "output": "图像感知TSV/TCV及元素偏好",
+    "scale": "50 selected_image_pairs; 317 student_raters",
+    "unit": "selected_image_pairs; student_raters",
+    "quantities": [
+      {
+        "unit": "selected_image_pairs",
+        "value": 50
+      },
+      {
+        "unit": "student_raters",
+        "value": 317
+      }
+    ],
+    "origin": "街景与热像配对的学生感知评价",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Image-based thermal perception",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-04-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114322",
+    "reported_results": "",
+    "protocol_notes": "图像感知、现场物理暴露与空间改造效应不同；色彩和绿量的SHAP关联不能当作实际降温的因果结论。",
+    "comparison_design": "在同地点、同时间配对照片、辐射暴露及独立人体投票。"
+  },
+  {
+    "id": "outpatient-cnnlstm-maml-2026-protocol",
+    "paper_id": "outpatient-cnnlstm-maml-2026",
+    "resource_type": "研究协议",
+    "task": "医院多模态时序与元学习预测",
+    "input": "预测时刻可见的候诊区时序",
+    "output": "短期人体热响应与30分钟前瞻",
+    "scale": "11088 valid records; 3 observation months; 30 forecast horizon minutes",
+    "unit": "valid records; observation months; forecast horizon minutes",
+    "quantities": [
+      {
+        "unit": "valid records",
+        "value": 11088
+      },
+      {
+        "unit": "observation months",
+        "value": 3
+      },
+      {
+        "unit": "forecast horizon minutes",
+        "value": 30
+      }
+    ],
+    "origin": "医院门诊候诊区三个月现场",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Short-horizon response prediction; adaptation; sensor reduction",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-02-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2025.116794",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.116794",
+    "reported_results": "",
+    "protocol_notes": "三个月候诊区数据包含11088条有效记录，短时预测关注30分钟时域。比较可按人员、日期和输入可见时点分组，分别评价元学习适应与精简传感输入。",
+    "comparison_design": "三个月候诊区数据包含11088条有效记录，短时预测关注30分钟时域。比较可按人员、日期和输入可见时点分组，分别评价元学习适应与精简传感输入。"
+  },
+  {
+    "id": "cold-residential-overheating-2026-protocol",
+    "paper_id": "cold-residential-overheating-2026",
+    "resource_type": "研究协议",
+    "task": "自然通风住宅夏季过热条件下的热感觉预测",
+    "input": "住宅环境与问卷",
+    "output": "主观热感觉及客观过热分别评价",
+    "scale": "24 residences; 7926 tracking records",
+    "unit": "residences; tracking records",
+    "quantities": [
+      {
+        "unit": "residences",
+        "value": 24
+      },
+      {
+        "unit": "tracking records",
+        "value": 7926
+      }
+    ],
+    "origin": "寒冷/严寒地区住宅夏季监测",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Overheating exposure; subjective prediction; dwelling/time holdout",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-04-01",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.115981",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.115981",
+    "reported_results": "",
+    "protocol_notes": "24处住宅提供7926条夏季跟踪记录。比较可分别记录住户、住宅和投票事件，将客观过热暴露与人体反馈并列，并设置住宅留出和后续时间测试。",
+    "comparison_design": "24处住宅提供7926条夏季跟踪记录。比较可分别记录住户、住宅和投票事件，将客观过热暴露与人体反馈并列，并设置住宅留出和后续时间测试。"
+  },
+  {
+    "id": "nursing-occupancy-sensation-2026-protocol",
+    "paper_id": "nursing-occupancy-sensation-2026",
+    "resource_type": "研究协议",
+    "task": "养老院的空间占用与动态热感觉",
+    "input": "占用、环境、生理及行为",
+    "output": "功能房间占用及人体热感觉",
+    "scale": "16 winter participants; 16 summer participants",
+    "unit": "winter participants; summer participants",
+    "quantities": [
+      {
+        "unit": "winter participants",
+        "value": 16
+      },
+      {
+        "unit": "summer participants",
+        "value": 16
+      }
+    ],
+    "origin": "重庆养老院冬夏调查",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Occupancy prediction; dynamic sensation; seasonal transfer",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-07",
+    "official_url": "https://doi.org/10.1016/j.jobe.2026.117019",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.jobe.2026.117019",
+    "reported_results": "",
+    "protocol_notes": "冬季与夏季各16人的调查按季节列账，身份对应关系单独记录。占用Markov链和热感觉预测分别评价，重采样在训练折内完成，再测试季节与房间迁移。",
+    "comparison_design": "冬季与夏季各16人的调查按季节列账，身份对应关系单独记录。占用Markov链和热感觉预测分别评价，重采样在训练折内完成，再测试季节与房间迁移。"
+  },
+  {
+    "id": "winter-dr-history-2026-protocol",
+    "paper_id": "winter-dr-history-2026",
+    "resource_type": "研究协议",
+    "task": "冬季需求响应预热的瞬态热感觉",
+    "input": "过去热历史及生理、心理响应",
+    "output": "TSV与生理/心理响应",
+    "scale": "42 participants",
+    "unit": "participants",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 42
+      }
+    ],
+    "origin": "42人冬季气候室预热实验",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Phase-specific TSV error; recovery; thermal-history ablation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06-15",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117461",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117461",
+    "reported_results": "",
+    "protocol_notes": "42人的实验分稳态、预热、保持和降温阶段，保持温度为25–29°C。比较可在相同温度轨迹下改变1/3/5分钟历史输入，观察各阶段误差、恢复速度与人员差异。",
+    "comparison_design": "42人的实验分稳态、预热、保持和降温阶段，保持温度为25–29°C。比较可在相同温度轨迹下改变1/3/5分钟历史输入，观察各阶段误差、恢复速度与人员差异。"
+  },
+  {
+    "id": "elder-dualpath-local-2026-protocol",
+    "paper_id": "elder-dualpath-local-2026",
+    "resource_type": "研究协议",
+    "task": "老年冷环境的局部热感觉动态基线",
+    "input": "局部温度历史与冷负荷",
+    "output": "身体局部LTS与热历史效应",
+    "scale": "30 older_participants; 9 changing_temperature_conditions",
+    "unit": "older_participants; changing_temperature_conditions",
+    "quantities": [
+      {
+        "unit": "older_participants",
+        "value": 30
+      },
+      {
+        "unit": "changing_temperature_conditions",
+        "value": 9
+      }
+    ],
+    "origin": "30名老年人的九种变温工况",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Local thermal sensation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117428",
+    "reported_results": "",
+    "protocol_notes": "局部感觉与整体舒适/偏好不同；模型拟合和新人员外部验证分开，回暖路径的皮温稳定也不保证感觉稳定。",
+    "comparison_design": "在同局部标签尺度下，以整人留出比较降温和回暖路径。"
+  },
+  {
+    "id": "comfort-predictor-cosim-2026-protocol",
+    "paper_id": "comfort-predictor-cosim-2026",
+    "resource_type": "研究协议",
+    "task": "热感觉预测器到建筑控制的共同仿真",
+    "input": "热预测器与有界设定点动作",
+    "output": "预测舒适违约及能耗取舍",
+    "scale": "148148 modeling_feedback_records",
+    "unit": "modeling_feedback_records",
+    "quantities": [
+      {
+        "unit": "modeling_feedback_records",
+        "value": 148148
+      }
+    ],
+    "origin": "EnergyPlus建筑控制共同仿真",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Computed PMV constraints; simulated energy",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-02",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.116745",
+    "reported_results": "",
+    "protocol_notes": "单变量离散控制下优化传统PMV已带来收益，复杂预测器增益有限；仿真舒适指标不等独立人体长期反馈。",
+    "comparison_design": "先固定控制逻辑替换预测器，再固定预测器改变控制策略。"
+  },
+  {
+    "id": "split-heatpump-chronological-2026-protocol",
+    "paper_id": "split-heatpump-chronological-2026",
+    "resource_type": "研究协议",
+    "task": "热偏好驱动的实楼分体热泵运行",
+    "input": "穿戴、环境及真实热泵接口",
+    "output": "热偏好分类与设备运行可行性",
+    "scale": "16 participants",
+    "unit": "participants",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 16
+      }
+    ],
+    "origin": "16人办公室实验与真实热泵运行",
+    "annotation": "",
+    "train_validation_test_split": "Random and chronological splits separately",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy by split; comfort; electricity; feedback burden",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "首次上线: 2026-08-03 · 发表／会期: 2026-11",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.118039",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118039",
+    "reported_results": "Accuracy 96.36% random; 65.6% chronological",
+    "protocol_notes": "16人办公实验的随机划分准确率为96.36%，时间划分为65.6%。比较可固定用户、输入窗口和热泵权限，按预测、动作和运行结果分层，记录长期舒适、电耗与反馈量。",
+    "comparison_design": "16人办公实验的随机划分准确率为96.36%，时间划分为65.6%。比较可固定用户、输入窗口和热泵权限，按预测、动作和运行结果分层，记录长期舒适、电耗与反馈量。"
+  },
+  {
+    "id": "visionmrt-urban-exposure-2026-protocol",
+    "paper_id": "visionmrt-urban-exposure-2026",
+    "resource_type": "研究协议",
+    "task": "图像与局部三维几何到行人热暴露",
+    "input": "六向照片与气象",
+    "output": "MRT、PET、UTCI，非个人主观反馈",
+    "scale": "132 locations; 1174 measurement_records; 6 photo_directions",
+    "unit": "locations; measurement_records; photo_directions",
+    "quantities": [
+      {
+        "unit": "locations",
+        "value": 132
+      },
+      {
+        "unit": "measurement_records",
+        "value": 1174
+      },
+      {
+        "unit": "photo_directions",
+        "value": 6
+      }
+    ],
+    "origin": "Phoenix夏季室外辐射测量",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "MRT; PET; UTCI",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-11-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.scs.2026.108016",
+    "reported_results": "",
+    "protocol_notes": "在Phoenix夏季132地点1174记录验证的是辐射暴露；MRT的摄氏误差不能当人体TSV/TCV分类表现，其他城市季节需另测。",
+    "comparison_design": "按遮阴、视角、天气及新地点分层物理暴露误差，并配对人体反应。"
+  },
+  {
+    "id": "outdoor-age-thermal-humidity-2026-protocol",
+    "paper_id": "outdoor-age-thermal-humidity-2026",
+    "resource_type": "研究协议",
+    "task": "室外年龄差异下的热与湿感知",
+    "input": "室外环境、生理及主观反馈",
+    "output": "TCV与干/湿HSV分别评价",
+    "scale": "12 participants; 12 days; 6 younger participants; 6 older participants",
+    "unit": "participants; days; younger participants; older participants",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 12
+      },
+      {
+        "unit": "days",
+        "value": 12
+      },
+      {
+        "unit": "younger participants",
+        "value": 6
+      },
+      {
+        "unit": "older participants",
+        "value": 6
+      }
+    ],
+    "origin": "多种城市微环境，12名参与者",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Thermal/humidity prediction; group error; uncertainty",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-02-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114199",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114199",
+    "reported_results": "",
+    "protocol_notes": "12人、12天实验包含青年与老年各6人，热舒适和湿感觉的记录分别计量。比较可固定天气与活动条件，按人员和日期留出，同时报告年龄组误差与不确定性。",
+    "comparison_design": "12人、12天实验包含青年与老年各6人，热舒适和湿感觉的记录分别计量。比较可固定天气与活动条件，按人员和日期留出，同时报告年龄组误差与不确定性。"
+  },
+  {
+    "id": "sunshade-transient-trajectories-2026-protocol",
+    "paper_id": "sunshade-transient-trajectories-2026",
+    "resource_type": "研究协议",
+    "task": "室外辐射阶跃下的感知模式与过程重建",
+    "input": "日照与遮阴暴露事件",
+    "output": "模式归属、过程参数与TSV轨迹",
+    "scale": "30 participants; 200 person_trials; 3 response_patterns",
+    "unit": "participants; person_trials; response_patterns",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 30
+      },
+      {
+        "unit": "person_trials",
+        "value": 200
+      },
+      {
+        "unit": "response_patterns",
+        "value": 3
+      }
+    ],
+    "origin": "30人200人次日照遮阴过渡",
+    "annotation": "",
+    "train_validation_test_split": "Participant-grouped response-pattern tests",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Response-pattern accuracy; amplitude; settling time",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-11-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115169",
+    "reported_results": "Response-pattern accuracy 0.79/0.69 for source transition tasks",
+    "protocol_notes": "30人、200人次构成三种响应模式的评价；0.79/0.69对应按人员分组的模式分类。将日照到遮阴及反向过渡分列，联合比较模式识别、感觉幅度、稳定时间和完整TSV轨迹，并按人及季节留出。",
+    "comparison_design": "30人、200人次构成三种响应模式的评价；0.79/0.69对应按人员分组的模式分类。将日照到遮阴及反向过渡分列，联合比较模式识别、感觉幅度、稳定时间和完整TSV轨迹，并按人及季节留出。"
+  },
+  {
+    "id": "stratified-crossload-pmv-2026-protocol",
+    "paper_id": "stratified-crossload-pmv-2026",
+    "resource_type": "研究协议",
+    "task": "分层微环境跨负荷的PMV代理与共仿真",
+    "input": "验证CFD、热人偶数据及候选传感位置",
+    "output": "计算PMV及时间平均PMV",
+    "scale": "6 cooling_loads; 21 supply_conditions; 430 candidate_sensor_locations",
+    "unit": "cooling_loads; supply_conditions; candidate_sensor_locations",
+    "quantities": [
+      {
+        "unit": "cooling_loads",
+        "value": 6
+      },
+      {
+        "unit": "supply_conditions",
+        "value": 21
+      },
+      {
+        "unit": "candidate_sensor_locations",
+        "value": 430
+      }
+    ],
+    "origin": "两热人偶实验室与验证CFD情景",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Computed PMV; CFD/control response",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-10",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117931",
+    "reported_results": "",
+    "protocol_notes": "430个候选传感位置不是430名受试者；热人偶/CFD与计算PMV闭环不等人体热感觉、真实设备或新负荷的独立实测验证。",
+    "comparison_design": "将传感位置搜索与留出负荷分开，在模拟测试后独立评价真实动作。"
+  },
+  {
+    "id": "conversational-gemma-preference-2026-protocol",
+    "paper_id": "conversational-gemma-preference-2026",
+    "resource_type": "研究协议",
+    "task": "轻量LLM的个人偏好轨迹回归",
+    "input": "四轮温度调节及语言历史",
+    "output": "由交互历史推得的舒适目标温度",
+    "scale": "450 original_trajectories; 411 retained_trajectories; 4 interaction_turns",
+    "unit": "original_trajectories; retained_trajectories; interaction_turns",
+    "quantities": [
+      {
+        "unit": "original_trajectories",
+        "value": 450
+      },
+      {
+        "unit": "retained_trajectories",
+        "value": 411
+      },
+      {
+        "unit": "interaction_turns",
+        "value": 4
+      }
+    ],
+    "origin": "同一办公室30天晚间调整会话",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Preferred target-temperature error",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-04",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117181",
+    "reported_results": "",
+    "protocol_notes": "450条原始轨迹与411条保留轨迹分别作为分母，四轮交互的目标温度误差随会话完成率列出。按人和日期留出，并共同记录持续不舒适、日志完整性、反馈轮数和目标温度校准。",
+    "comparison_design": "450条原始轨迹与411条保留轨迹分别作为分母，四轮交互的目标温度误差随会话完成率列出。按人和日期留出，并共同记录持续不舒适、日志完整性、反馈轮数和目标温度校准。"
+  },
+  {
+    "id": "speaking-behavior-shift-2026-protocol",
+    "paper_id": "speaking-behavior-shift-2026",
+    "resource_type": "研究协议",
+    "task": "说话活动变化下的热感觉预测",
+    "input": "生理、环境及活动条件",
+    "output": "TSV，行为内与跨行为分别测试",
+    "scale": "30 participants; 3 temperature_levels; 3 behavior_conditions",
+    "unit": "participants; temperature_levels; behavior_conditions",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 30
+      },
+      {
+        "unit": "temperature_levels",
+        "value": 3
+      },
+      {
+        "unit": "behavior_conditions",
+        "value": 3
+      }
+    ],
+    "origin": "30人三温度及三类说话活动实验",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Within-behavior and cross-behavior accuracy",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-01-15",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.116702",
+    "reported_results": "DRF accuracy 79% silence; 43% presentation; 45.3% conversation",
+    "protocol_notes": "静默DRF准确率79%、演说43%和交谈45.3%按行为条件分列。将整人留出与跨行为测试交叉，固定生理和环境输入，并单独评价活动识别及显式活动标签带来的收益。",
+    "comparison_design": "静默DRF准确率79%、演说43%和交谈45.3%按行为条件分列。将整人留出与跨行为测试交叉，固定生理和环境输入，并单独评价活动识别及显式活动标签带来的收益。"
+  },
+  {
+    "id": "indoor-adaptation-causal-diagram-2026-protocol",
+    "paper_id": "indoor-adaptation-causal-diagram-2026",
+    "resource_type": "研究协议",
+    "task": "室内热适应的因果图建模",
+    "input": "观察性DBII暴露、情境及因果图",
+    "output": "室内热条件对TSV的效应及SET舒适区",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "ASHRAE DBII观察性暴露数据",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Adaptive thermal response; SET interval",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-11-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118097",
+    "reported_results": "",
+    "protocol_notes": "先规定室内暴露、混杂集合和时间尺度，再比较因果图简化与模型拟合。19–28°C保留SET量纲；按建筑和气候划分数据，记录效应敏感性、预测误差及SET到实际运行条件的转换。",
+    "comparison_design": "先规定室内暴露、混杂集合和时间尺度，再比较因果图简化与模型拟合。19–28°C保留SET量纲；按建筑和气候划分数据，记录效应敏感性、预测误差及SET到实际运行条件的转换。"
+  },
+  {
+    "id": "multiseason-classroom-shap-2026-protocol",
+    "paper_id": "multiseason-classroom-shap-2026",
+    "resource_type": "研究协议",
+    "task": "自然通风课堂的多季人体与气候关联",
+    "input": "课堂气候、环境及个人字段",
+    "output": "TSV、中性与可接受区间",
+    "scale": "1605 field_records",
+    "unit": "field_records",
+    "quantities": [
+      {
+        "unit": "field_records",
+        "value": 1605
+      }
+    ],
+    "origin": "印度Jalpaiguri教学楼11间自然通风教室",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Thermal sensation; neutral/comfort ranges; SHAP",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-11-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118138",
+    "reported_results": "",
+    "protocol_notes": "1605条现场记录与独立参与人数分列。按季节、人员和教室留出，分别报告TSV误差、中性/可接受区间及SHAP预测归因；气候暴露分析同时记录混杂与输入范围。",
+    "comparison_design": "1605条现场记录与独立参与人数分列。按季节、人员和教室留出，分别报告TSV误差、中性/可接受区间及SHAP预测归因；气候暴露分析同时记录混杂与输入范围。"
+  },
+  {
+    "id": "coretemp-physics-residual-2026-protocol",
+    "paper_id": "coretemp-physics-residual-2026",
+    "resource_type": "研究协议",
+    "task": "物理生理基线加神经残差的状态估计",
+    "input": "心率与头部皮温",
+    "output": "核心体温Tc，非TSV/TPV",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "参与者分组的核心体温估计",
+    "annotation": "",
+    "train_validation_test_split": "Participant-grouped evaluation",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Core-temperature estimation; heart-rate-noise sensitivity",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-11-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.eswa.2026.133001",
+    "reported_results": "",
+    "protocol_notes": "目标是核心体温与热健康监测，不是人体舒适投票；残差修正不同于微分方程损失PINN，合成心率噪声不等全部真实传感失效。",
+    "comparison_design": "使用整人留出与实测生理参照，再分别改变真实传感噪声条件。"
+  },
+  {
+    "id": "zhang-local-sensation-2010-protocol",
+    "paper_id": "zhang-local-sensation-2010",
+    "resource_type": "研究协议",
+    "task": "非均匀/瞬态环境的局部感觉",
+    "input": "局部、平均皮温及动态生理变化",
+    "output": "19部位局部热感觉",
+    "scale": "19 local_body_regions",
+    "unit": "local_body_regions",
+    "quantities": [
+      {
+        "unit": "local_body_regions",
+        "value": 19
+      }
+    ],
+    "origin": "非均匀与瞬态人体局部刺激",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Local thermal sensation",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2010-02",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2009.06.018",
+    "reported_results": "",
+    "protocol_notes": "局部实验及扩展九级感知量表与七级个人投票任务不同；系列三篇分别处理局部感觉、局部舒适与整体聚合。",
+    "comparison_design": "保留局部量表锚点，分别比较生理量、主观映射及聚合误差。"
+  },
+  {
+    "id": "jos3-physiology-opencode-2021-protocol",
+    "paper_id": "jos3-physiology-opencode-2021",
+    "resource_type": "研究协议",
+    "task": "多部位人体热调节与生理代理",
+    "input": "个人参数、服装、活动及边界条件",
+    "output": "皮温、核心体温与出汗，非主观投票",
+    "scale": "17 body_segments",
+    "unit": "body_segments",
+    "quantities": [
+      {
+        "unit": "body_segments",
+        "value": 17
+      }
+    ],
+    "origin": "17部位人体热调节模拟",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Skin/core temperature; sweating",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2021-01",
+    "official_url": "",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2020.110575",
+    "reported_results": "",
+    "protocol_notes": "生理模拟输出不同于主观感觉/偏好真值；个体参数、服装、边界条件和代码版本决定物理代理的适用条件。",
+    "comparison_design": "记录个人参数与边界输入，再用独立测量比较生理输出。"
+  },
+  {
+    "id": "participatory-adaptive-robot-comfort-2026-protocol",
+    "paper_id": "participatory-adaptive-robot-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "长期多人感知与在线热感觉更新",
+    "input": "视频、环境与人员反馈",
+    "output": "身份一致热感觉预测",
+    "scale": "57 deployment_days; 1557 valid_votes; 39181 environmental_samples; 10500000 processed_frames_lower_bound",
+    "unit": "deployment_days; valid_votes; environmental_samples; processed_frames_lower_bound",
+    "quantities": [
+      {
+        "unit": "deployment_days",
+        "value": 57
+      },
+      {
+        "unit": "valid_votes",
+        "value": 1557
+      },
+      {
+        "unit": "environmental_samples",
+        "value": 39181
+      },
+      {
+        "unit": "processed_frames_lower_bound",
+        "value": 10500000
+      }
+    ],
+    "origin": "深圳购物中心",
+    "annotation": "有效主观热感觉票",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "mAP; identity switches; ±0.5 TSV accuracy",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-10-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115022",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115022",
+    "reported_results": "mAP decorative/composite .87/.82; ID switches112→32; weekday/weekend tolerance accuracy88.4%/89.8%.",
+    "protocol_notes": "57天收集1557个有效热感觉票、39181条环境样本和超过1050万处理帧。装饰/复合干扰mAP为0.87/0.82；语义融合后身份切换112→32，工作日/周末±0.5TSV容差准确率88.4%/89.8%。 以完整日期与身份留出，固定反馈票数比较感知、身份修复和在线更新；联合记录帧覆盖、错配、投票预测与人工纠正成本。",
+    "comparison_design": "以完整日期与身份留出，固定反馈票数比较感知、身份修复和在线更新；联合记录帧覆盖、错配、投票预测与人工纠正成本。"
+  },
+  {
+    "id": "tcmlpmixer-adaptive-multisource-2026-protocol",
+    "paper_id": "tcmlpmixer-adaptive-multisource-2026",
+    "resource_type": "研究协议",
+    "task": "多源选择、因子交互与行为伪标签适应",
+    "input": "多源舒适因子与行为",
+    "output": "个人舒适分类及在线更新",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "正交实验与目标域更新",
+    "annotation": "主观数据与行为派生伪标签分别组织",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy; transfer gain (percentage points)",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-10",
+    "official_url": "https://doi.org/10.1016/j.applthermaleng.2026.133350",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.applthermaleng.2026.133350",
+    "reported_results": "Matched-pretrain gain7.40pp; limited-target-transfer gain4.82pp; online79.63%→92.57%.",
+    "protocol_notes": "相同模态和相近模型规模下，相对DNN提高7.40个百分点；有限目标数据下，相对DNN迁移模型提高4.82个百分点。在线更新准确率79.63%→92.57%，对应作者的目标域评价过程。 按人员和连续日期划分，在同一反馈预算下消融源选择、交互建模和伪标签；用独立人工票核对更新前后校准与累计错误。",
+    "comparison_design": "按人员和连续日期划分，在同一反馈预算下消融源选择、交互建模和伪标签；用独立人工票核对更新前后校准与累计错误。"
+  },
+  {
+    "id": "stepdown-physiological-thermal-sensation-2026-protocol",
+    "paper_id": "stepdown-physiological-thermal-sensation-2026",
+    "resource_type": "研究协议",
+    "task": "降温过渡中的局部与整体热感觉",
+    "input": "环境、局部皮温与时间",
+    "output": "局部/整体TSV及多量表响应",
+    "scale": "142 participants; 59 male_participants; 83 female_participants; 700 survey_conditions; 12 skin_measurement_sites; 11 local_TSV_question_sites",
+    "unit": "participants; male_participants; female_participants; survey_conditions; skin_measurement_sites; local_TSV_question_sites",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 142
+      },
+      {
+        "unit": "male_participants",
+        "value": 59
+      },
+      {
+        "unit": "female_participants",
+        "value": 83
+      },
+      {
+        "unit": "survey_conditions",
+        "value": 700
+      },
+      {
+        "unit": "skin_measurement_sites",
+        "value": 12
+      },
+      {
+        "unit": "local_TSV_question_sites",
+        "value": 11
+      }
+    ],
+    "origin": "暖偏户外降温过渡",
+    "annotation": "TSV; TCV; TA; TP; TSW",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TSV prediction; temperature derivatives; scale associations",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-03-23; 2026-06-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114545",
+    "license_and_access": "Article CC BY-NC-ND4.0; data access separately governed.",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114545",
+    "reported_results": "142 participants and700conditions are separate units.",
+    "protocol_notes": "142人中59男、83女，700个主观调查条件；皮温测量涉及12部位，局部TSV问卷涉及11部位。TSV、TCV、可接受性、愉悦与停留意愿分别记录。首发3月23日、正式卷期6月1日。 按完整降温事件与人员留出，比较皮温水平、导数和日照风修正；按转变后时间报告峰值、恢复和量表变化，并与升温阶段对齐。",
+    "comparison_design": "按完整降温事件与人员留出，比较皮温水平、导数和日照风修正；按转变后时间报告峰值、恢复和量表变化，并与升温阶段对齐。"
+  },
+  {
+    "id": "eeg-hrv-eda-comfort-biomarker-comparison-2026-protocol",
+    "paper_id": "eeg-hrv-eda-comfort-biomarker-comparison-2026",
+    "resource_type": "研究协议",
+    "task": "单一生理模态的预测与资源比较",
+    "input": "EEG、HRV或EDA",
+    "output": "舒适分类与计算成本",
+    "scale": "3 physiological_modalities",
+    "unit": "physiological_modalities",
+    "quantities": [
+      {
+        "unit": "physiological_modalities",
+        "value": 3
+      }
+    ],
+    "origin": "受控热环境",
+    "annotation": "舒适满意度标签",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "F-measure; memory(MB); relative compute cost",
+    "baseline_protocol": "",
+    "budget": "Bayesian hyperparameter optimization per modality.",
+    "version_date": "2026-03",
+    "official_url": "https://doi.org/10.1016/j.bspc.2025.108972",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.bspc.2025.108972",
+    "reported_results": "HRV F-measure.95; memory.78MB; relative compute cost.89 versus EEG.",
+    "protocol_notes": "HRV模型报告F-measure0.95、内存0.78MB，相对EEG基线计算成本0.89。模态选择连同预处理、网络结构和优化预算一起构成实验条件。 在相同人员划分和搜索预算下比较三模态，按采集时间、佩戴负担、延迟、校准和Macro-F1形成资源面板；再评估组合模态的增量。",
+    "comparison_design": "在相同人员划分和搜索预算下比较三模态，按采集时间、佩戴负担、延迟、校准和Macro-F1形成资源面板；再评估组合模态的增量。"
+  },
+  {
+    "id": "dc3-subjective-state-encoding-2026-protocol",
+    "paper_id": "dc3-subjective-state-encoding-2026",
+    "resource_type": "研究协议",
+    "task": "感觉、偏好与可接受性的联合状态编码",
+    "input": "环境量与主观信息组合",
+    "output": "21类联合舒适状态",
+    "scale": "12116 Indian_observations; 21 joint_states",
+    "unit": "Indian_observations; joint_states",
+    "quantities": [
+      {
+        "unit": "Indian_observations",
+        "value": 12116
+      },
+      {
+        "unit": "joint_states",
+        "value": 21
+      }
+    ],
+    "origin": "ASHRAE Database II印度子集",
+    "annotation": "感觉、偏好、可接受性派生编码",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "State classification; feature-information budget",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-04-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114324",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114324",
+    "reported_results": "State definition and subjective-input availability are jointly specified.",
+    "protocol_notes": "12116条印度观测用于区域内模型开发与评价。主观反馈既参与状态定义也进入部分特征组合，适合用于量表和交互反馈接口的比较。",
+    "comparison_design": "先区分物理输入、主动问询与已获得主观票三种信息预算，再评估各自的状态预测和动作建议；按源研究与建筑分组留出。"
+  },
+  {
+    "id": "tci-standard-anchored-moe-2026-protocol",
+    "paper_id": "tci-standard-anchored-moe-2026",
+    "resource_type": "研究协议",
+    "task": "标准合成场景的可解释舒适代理",
+    "input": "整体、局部与瞬态13输入",
+    "output": "有界舒适分数与3类",
+    "scale": "13 input_variables; 3 output_classes",
+    "unit": "input_variables; output_classes",
+    "quantities": [
+      {
+        "unit": "input_variables",
+        "value": 13
+      },
+      {
+        "unit": "output_classes",
+        "value": 3
+      }
+    ],
+    "origin": "标准锚定合成场景",
+    "annotation": "ASHRAE/ISO准则派生标签",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Scenario checks; sensitivity; counterfactual response",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-03-27; 2026-03-27",
+    "official_url": "https://doi.org/10.1155/ina/3317919",
+    "license_and_access": "Publisher article; standard-derived synthetic-scene protocol.",
+    "paper_url": "https://doi.org/10.1155/ina/3317919",
+    "reported_results": "Standard-derived calibration and scenario validation.",
+    "protocol_notes": "13项输入覆盖温湿风、辐射不对称、垂直温差、地板、衣着、代谢和适应背景。训练与校准采用ASHRAE/ISO准则锚定的合成场景，评价包括敏感性和反事实场景检查。",
+    "comparison_design": "把标准派生标签与独立人员反馈分列，在同一温湿风扰动下比较变化方向与校准；按人群和空间检验冷暖分区门控及局部惩罚。"
+  },
+  {
+    "id": "pomdp-lookahead-comfort-control-2026-protocol",
+    "paper_id": "pomdp-lookahead-comfort-control-2026",
+    "resource_type": "研究协议",
+    "task": "部分观测PMV规划与配对控制比较",
+    "input": "部分观测热状态与PMV",
+    "output": "HVAC动作",
+    "scale": "50 runs_per_controller; 3 controllers",
+    "unit": "runs_per_controller; controllers",
+    "quantities": [
+      {
+        "unit": "runs_per_controller",
+        "value": 50
+      },
+      {
+        "unit": "controllers",
+        "value": 3
+      }
+    ],
+    "origin": "Python–MATLAB/Simulink",
+    "annotation": "ISO7730 PMV目标",
+    "train_validation_test_split": "各控制器共享配对初始与外部条件",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Mean absolute PMV; comfort residence; commanded speed(m/s)",
+    "baseline_protocol": "",
+    "budget": "50 runs per controller; shared actions/rewards for Greedy/POUCT.",
+    "version_date": "2026-12-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.118273",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118273",
+    "reported_results": "Greedy→POUCT:absolutePMV.3453→.1978;comfort73.64%→95.68%;speed.2527→.1917m/s.",
+    "protocol_notes": "每控制器50次配对运行。相对Greedy，平均绝对PMV0.3453→0.1978、舒适时间73.64%→95.68%、指令风速0.2527→0.1917m/s。PID比较沿各自轨迹与指标单列。",
+    "comparison_design": "固定动作、初始状态和奖励，逐步增加观测缺失、噪声与人员变化，比较规划深度、计算预算、舒适和动作平滑性；物理能耗另接设备模型。"
+  },
+  {
+    "id": "bodyzone-residual-sac-thermal-management-2026-protocol",
+    "paper_id": "bodyzone-residual-sac-thermal-management-2026",
+    "resource_type": "研究协议",
+    "task": "生理模型下六身体区域的残差控制",
+    "input": "六区域生理状态与预设目标",
+    "output": "分区加热与有界残差动作",
+    "scale": "6 body_regions",
+    "unit": "body_regions",
+    "quantities": [
+      {
+        "unit": "body_regions",
+        "value": 6
+      }
+    ],
+    "origin": "JOS-3与残差适应模拟",
+    "annotation": "预设温度画像作为偏好代理",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Tracking error; target-band coverage; power; training transitions",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-10-15",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117961",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117961",
+    "reported_results": "Residual~4%baseline transitions;tracking error−71–74%;target-band coverage100%;higher-target power+45%.",
+    "protocol_notes": "残差模拟约用基线SAC训练转移数的4%，温度跟踪误差下降71–74%、目标带覆盖100%。目标画像是预定义温度偏好代理，增加目标温度时功率可增加45%。",
+    "comparison_design": "共享基线策略，按区域目标变化比较全量再训练与残差适应；将温度跟踪、人工舒适票与加热功率分别评价，并记录每区域资源分配。"
+  },
+  {
+    "id": "personal-oracle-rl-intervention-2026-protocol",
+    "paper_id": "personal-oracle-rl-intervention-2026",
+    "resource_type": "研究协议",
+    "task": "个人偏好概率到代理环境干预",
+    "input": "可穿戴生理与环境描述",
+    "output": "偏好概率及代理干预",
+    "scale": "14 participants",
+    "unit": "participants",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 14
+      }
+    ],
+    "origin": "公开个人可穿戴数据",
+    "annotation": "冷/保持/暖偏好",
+    "train_validation_test_split": "每人时间70/10/20训练验证测试",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy; Macro-F1; Cohen kappa; proxy reward; switching",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-08-19; 2026-08-19",
+    "official_url": "https://arxiv.org/abs/2608.20423",
+    "license_and_access": "",
+    "paper_url": "https://arxiv.org/abs/2608.20423",
+    "reported_results": "Participant-specific prediction; CB/QL/DQN compared under a common proxy environment.",
+    "protocol_notes": "14人各自按时间70/10/20划分训练、验证、测试。控制阶段使用等效环境温度的代理；CB偏向较高预测舒适与奖励，QL在代理干预单位收益上突出。",
+    "comparison_design": "保持同一预测器和反馈预算，逐步加入已校准热动态与设备执行；分别报告偏好概率、动作、实测温度和电耗，使代理收益与物理响应对应。"
+  },
+  {
+    "id": "stress-perception-pce-thermal-sensation-2026-protocol",
+    "paper_id": "stress-perception-pce-thermal-sensation-2026",
+    "resource_type": "研究协议",
+    "task": "热应激与主观热感觉的敏感性比较",
+    "input": "气温、湿度、风和平均辐射温度",
+    "output": "TSV分类与Sobol敏感性",
+    "scale": "9028 analysis_records; 9271 full_archive_records; 5 European_countries; 4 seasons",
+    "unit": "analysis_records; full_archive_records; European_countries; seasons",
+    "quantities": [
+      {
+        "unit": "analysis_records",
+        "value": 9028
+      },
+      {
+        "unit": "full_archive_records",
+        "value": 9271
+      },
+      {
+        "unit": "European_countries",
+        "value": 5
+      },
+      {
+        "unit": "seasons",
+        "value": 4
+      }
+    ],
+    "origin": "RUROS调查与同步气象",
+    "annotation": "五级TSV与独立热应激指标",
+    "train_validation_test_split": "MLP80%训练，具体留城/季方案为比较设计",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy; F1; Sobol indices; stress-surrogate rRMSE",
+    "baseline_protocol": "",
+    "budget": "MLP250epochs;earlystop40epochs;batch256.",
+    "version_date": "2026-07-28; 2026-07-28",
+    "official_url": "https://arxiv.org/abs/2607.25850",
+    "license_and_access": "",
+    "paper_url": "https://arxiv.org/abs/2607.25850",
+    "reported_results": "9028 analysis records versus9271 archived; stress-surrogate error distinct from sensation accuracy.",
+    "protocol_notes": "分析语料9028条，完整归档9271条，覆盖五国四季；MLP训练比例80%。热应激代理误差与TSV分类分别评价，城市敏感性取决于本地气象分布。",
+    "comparison_design": "对共同气象范围和重加权分布分别计算敏感性，再留出城市与季节；把风、遮阳和湿度干预映射到应激指标和主观票两个目标。"
+  },
+  {
+    "id": "pcm-pecs-radiant-coordination-2026-protocol",
+    "paper_id": "pcm-pecs-radiant-coordination-2026",
+    "resource_type": "研究协议",
+    "task": "个人热感觉到局部—背景协同控制",
+    "input": "环境量、个人反馈与设备状态",
+    "output": "个人热感觉、辐射板与HVAC动作",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "现场个人舒适数据与EnergyPlus",
+    "annotation": "人体投票与仿真冷负荷分层",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Neutral-zone vote share;cooling load;occupancy;person-level satisfaction",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-07-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114669",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114669",
+    "reported_results": {
+      "reported_neutral_vote_share_increase_percent": 29.2,
+      "simulated_cooling_load_reduction_percent_range": [
+        24.9,
+        28.4
+      ],
+      "low_occupancy_fraction": 0.25,
+      "low_occupancy_simulated_cooling_load_reduction_percent_range": [
+        38.4,
+        40.0
+      ]
+    },
+    "protocol_notes": "相对PMV控制，原文报告中性区投票占比提高29.2%；模拟冷负荷下降24.9–28.4%，25%使用率情景下降38.4–40.0%。人体票和模拟负荷分别保留量纲及场景。 固定个人模型、设备能力与气象，对照集中式、局部式与联合式控制；分别记录每人满意率、投票覆盖、动作及实测电耗，再与模拟负荷对应。",
+    "comparison_design": "固定个人模型、设备能力与气象，对照集中式、局部式与联合式控制；分别记录每人满意率、投票覆盖、动作及实测电耗，再与模拟负荷对应。"
+  },
+  {
+    "id": "session-building-hierarchical-comfort-2026-protocol",
+    "paper_id": "session-building-hierarchical-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "会话与建筑层级的热感知异质性",
+    "input": "环境与人员参数、主观量表和会话身份",
+    "output": "热感觉、层级方差及感知簇",
+    "scale": "1139 survey_records; 5 buildings; 2 monsoon_seasons; 3 perceptual_clusters",
+    "unit": "survey_records; buildings; monsoon_seasons; perceptual_clusters",
+    "quantities": [
+      {
+        "unit": "survey_records",
+        "value": 1139
+      },
+      {
+        "unit": "buildings",
+        "value": 5
+      },
+      {
+        "unit": "monsoon_seasons",
+        "value": 2
+      },
+      {
+        "unit": "perceptual_clusters",
+        "value": 3
+      }
+    ],
+    "origin": "Hyderabad自然通风大学现场",
+    "annotation": "会话与建筑联合随机截距",
+    "train_validation_test_split": "Cross-sectional field survey;grouped holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "ICC;regression coefficients;silhouette;neutral temperature",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-09-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114958",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114958",
+    "reported_results": {
+      "session_ICC": 0.163,
+      "building_ICC": 0.02,
+      "silhouette": 0.235,
+      "regression_neutral_temperature_C": 28.3
+    },
+    "protocol_notes": "1139条调查覆盖两个雨季；联合随机截距模型的会话ICC0.163、建筑ICC0.020。三类聚类silhouette0.235，回归中性温度28.3°C；聚类归属对应本次调查情境。",
+    "comparison_design": "按整次会话、建筑和季节留出，对照固定效应、随机截距与个人校准；在相同温度范围比较湿感、风感的增量，并报告层级置信区间。"
+  },
+  {
+    "id": "sensation-scale-action-information-2026-protocol",
+    "paper_id": "sensation-scale-action-information-2026",
+    "resource_type": "研究协议",
+    "task": "量表到调整方向的一致性和信息量",
+    "input": "热感觉、热偏好与环境温度",
+    "output": "量表一致性与逻辑信息增益",
+    "scale": "2 existing_databases; 3 coarse_scale_points; 7 fine_scale_points",
+    "unit": "existing_databases; coarse_scale_points; fine_scale_points",
+    "quantities": [
+      {
+        "unit": "existing_databases",
+        "value": 2
+      },
+      {
+        "unit": "coarse_scale_points",
+        "value": 3
+      },
+      {
+        "unit": "fine_scale_points",
+        "value": 7
+      }
+    ],
+    "origin": "两套既有热舒适数据库",
+    "annotation": "热偏好作为期望调整方向代理",
+    "train_validation_test_split": "Database analysis;person/source holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Jensen–Shannon distance;logic-aware information gain;action-direction agreement",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-03-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.114170",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.114170",
+    "reported_results": {},
+    "protocol_notes": "原文在两数据库中得到三点感觉量表更高的一致性，三点与七点的信息量相近；量表、偏好与实际设备动作分别定义。",
+    "comparison_design": "固定回答次数和控制器，交叉安排三点感觉、七点感觉与直接偏好；比较条件信息增益、动作方向错误、重复性和答题耗时，并按人员与来源留出。"
+  },
+  {
+    "id": "group-preference-satisfaction-achievement-2026-protocol",
+    "paper_id": "group-preference-satisfaction-achievement-2026",
+    "resource_type": "研究协议",
+    "task": "共享空间群体偏好与可达满意度",
+    "input": "个人偏好及群体组合",
+    "output": "最优温度、敏感性、最大满意率、SAR",
+    "scale": "10 small_simulated_group_size; 50 large_simulated_group_min; 500 large_simulated_group_max",
+    "unit": "small_simulated_group_size; large_simulated_group_min; large_simulated_group_max",
+    "quantities": [
+      {
+        "unit": "small_simulated_group_size",
+        "value": 10
+      },
+      {
+        "unit": "large_simulated_group_min",
+        "value": 50
+      },
+      {
+        "unit": "large_simulated_group_max",
+        "value": 500
+      }
+    ],
+    "origin": "ASHRAE DBII热偏好",
+    "annotation": "随机组合群体；人数为模拟规模",
+    "train_validation_test_split": "Stochastic group analysis",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Optimal temperature;thermal sensitivity;maximum satisfaction;SAR",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2025-10-27; 2026-01-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.113906",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.113906",
+    "reported_results": {},
+    "protocol_notes": "比较10人及50–500人模拟群体，最大满意率差异约3–14%；偏好温度标准差每增1°C对应约18%潜在最大满意率变化，属于原文随机组合分析。",
+    "comparison_design": "保持个人偏好曲线与总能量预算，比较平均满意率、最差人群、SAR及群体规模；改变分区或座位分组，记录可达上限和实际达到比例。"
+  },
+  {
+    "id": "air-supply-ddpg-rule-extraction-2026-protocol",
+    "paper_id": "air-supply-ddpg-rule-extraction-2026",
+    "resource_type": "研究协议",
+    "task": "送风逆向设计与可执行规则提取",
+    "input": "CFD边界、送风温度/速度及目标",
+    "output": "代理流场、逆向解与决策树规则",
+    "scale": "3 DDPG_strategy_variants; 5 surrogate_output_fields",
+    "unit": "DDPG_strategy_variants; surrogate_output_fields",
+    "quantities": [
+      {
+        "unit": "DDPG_strategy_variants",
+        "value": 3
+      },
+      {
+        "unit": "surrogate_output_fields",
+        "value": 5
+      }
+    ],
+    "origin": "实验校核CFD与MLP代理",
+    "annotation": "流场目标与规则闭环分别评价",
+    "train_validation_test_split": "Fixed-load office;new-load holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Field MSE;R2;relative error;rule fidelity;execution cost;Jacobian convergence",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-06-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114626",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114626",
+    "reported_results": {},
+    "protocol_notes": "代理输出三个速度分量、温度和湍动能；规则深度和轨迹覆盖影响执行。研究单位为固定负荷办公室的流热场与逆向设计。",
+    "comparison_design": "固定CFD案例和调用预算，逐项比较搜索方法、轨迹选择与树深；在新初值和负荷下记录目标偏差、规则一致性、调用量及闭环收敛。"
+  },
+  {
+    "id": "pet-mean-variability-probabilistic-2026-protocol",
+    "paper_id": "pet-mean-variability-probabilistic-2026",
+    "resource_type": "研究协议",
+    "task": "户外PET均值和波动的概率预测",
+    "input": "气象、遥感指数与城市形态",
+    "output": "PET均值、标准差及可接受时段",
+    "scale": "2 predicted_PET_moments",
+    "unit": "predicted_PET_moments",
+    "quantities": [
+      {
+        "unit": "predicted_PET_moments",
+        "value": 2
+      }
+    ],
+    "origin": "地面观测和遥感；PET物理目标",
+    "annotation": "同位置的强度和波动分列",
+    "train_validation_test_split": "Location/season holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "PET mean/std R2;RMSE;SMAPE;distribution coverage;NATC",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2025-09-11; 2026-02-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.114102",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.114102",
+    "reported_results": {
+      "PET_mean_R2": 0.93,
+      "PET_mean_RMSE_C": 0.81,
+      "PET_std_R2": 0.85,
+      "PET_std_RMSE_C": 0.38
+    },
+    "protocol_notes": "原始预印本2025-09-11，v2为2025-12-09，正式卷期2026年2月。PET均值R²0.93/RMSE0.81°C，标准差R²0.85/RMSE0.38°C；两种输出分别评价。",
+    "comparison_design": "固定气象分布和地点划分，比较均值代理、均值—方差代理与完整分布；报告校准、区间覆盖和尾部暴露，并以独立人体票连接热感觉。"
+  },
+  {
+    "id": "lane-greening-sensitivity-clusters-2026-protocol",
+    "paper_id": "lane-greening-sensitivity-clusters-2026",
+    "resource_type": "研究协议",
+    "task": "街巷绿化的敏感性分组与设计",
+    "input": "巷道形态、树位、冠幅、覆盖与气象",
+    "output": "热环境代理与分簇绿化策略",
+    "scale": "400 LHS_parametric_designs",
+    "unit": "LHS_parametric_designs",
+    "quantities": [
+      {
+        "unit": "LHS_parametric_designs",
+        "value": 400
+      }
+    ],
+    "origin": "Ladybug参数模拟及现场测量",
+    "annotation": "SHAP解释与策略响应分簇",
+    "train_validation_test_split": "Parametric design sampling;morphology holdout proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Surrogate error;SHAP interactions;thermal-proxy response;field exposure",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-06-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114664",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114664",
+    "reported_results": {},
+    "protocol_notes": "样本单位为参数化方案，天气来自武汉TMY；几何、树冠与热环境代理共同构成设计设置。策略响应簇与住户偏好簇各自定义。",
+    "comparison_design": "固定天气和街巷约束，比较统一绿化与分簇策略；按新街巷形态留出，用物理复算及现场微气象检验，再结合行人暴露与独立偏好调查。"
+  },
+  {
+    "id": "comfort-credit-workstation-replay-2026-protocol",
+    "paper_id": "comfort-credit-workstation-replay-2026",
+    "resource_type": "研究协议",
+    "task": "资源约束下工位舒适优先级分配",
+    "input": "工位PMV代理、PV预测、电池与共享区域状态",
+    "output": "集中送风动作与资源调度",
+    "scale": "3 operation_window_types",
+    "unit": "operation_window_types",
+    "quantities": [
+      {
+        "unit": "operation_window_types",
+        "value": 3
+      }
+    ],
+    "origin": "LBNL FLEXLAB Dataset5测量回放",
+    "annotation": "实测A/B参考与校准虚拟Cell C",
+    "train_validation_test_split": "Replay-based virtual closed loop",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Mean PMV-proxy deviation;worst desk;Gini;comfort ratio;HVAC energy proxy;grid import",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-09-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114922",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114922",
+    "reported_results": {
+      "reported_Gini": 0.206,
+      "reported_worst_desk_deviation_reduction_percent": 56.7
+    },
+    "protocol_notes": "评价能源效率、移峰和削峰三类窗口；同时保留平均偏差、最差工位偏差与Gini。原文Gini上升到0.206，最差工位偏差下降56.7%，两个分布目标分别记录。",
+    "comparison_design": "固定集中式执行能力与气象，消融优先权重和PV/电池资源；报告每工位舒适时长、最差偏差、Gini、总电耗及净购电，并扫描偏好差异。"
+  },
+  {
+    "id": "winter-rider-dynamic-sensation-2026-protocol",
+    "paper_id": "winter-rider-dynamic-sensation-2026",
+    "resource_type": "研究协议",
+    "task": "风与日射切换中的动态热感觉",
+    "input": "气象、骑速、皮温及感觉票",
+    "output": "动态TSV轨迹",
+    "scale": "25 participants; 18 development_participants; 7 validation_participants; 1000 route_length_m; 250 building_shade_m; 250 tree_shade_m; 500 sunlit_m",
+    "unit": "participants; development_participants; validation_participants; route_length_m; building_shade_m; tree_shade_m; sunlit_m",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 25
+      },
+      {
+        "unit": "development_participants",
+        "value": 18
+      },
+      {
+        "unit": "validation_participants",
+        "value": 7
+      },
+      {
+        "unit": "route_length_m",
+        "value": 1000
+      },
+      {
+        "unit": "building_shade_m",
+        "value": 250
+      },
+      {
+        "unit": "tree_shade_m",
+        "value": 250
+      },
+      {
+        "unit": "sunlit_m",
+        "value": 500
+      }
+    ],
+    "origin": "南京初冬校园户外实验",
+    "annotation": "整人开发/验证；沿路线时序",
+    "train_validation_test_split": "18 development participants;7 validation participants",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TSV prediction error;trajectory response;skin-temperature rate;UTCI;wind/solar conditions",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-01-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.113778",
+    "license_and_access": "Original paper states authors lack permission to share the data",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.113778",
+    "reported_results": {},
+    "protocol_notes": "25名参与者中18人开发、7人验证；约1000米路线包含250米建筑阴影、250米树荫和500米日照。冬季上午暴露、骑速与相对风速共同确定模型条件。 保持路线与相对风速，交叉遮阴顺序及骑速，以整人和整次骑行留出；比较皮温值、导数和环境补偿，记录转换方向、峰值、恢复和TSV轨迹误差。",
+    "comparison_design": "保持路线与相对风速，交叉遮阴顺序及骑速，以整人和整次骑行留出；比较皮温值、导数和环境补偿，记录转换方向、峰值、恢复和TSV轨迹误差。"
+  },
+  {
+    "id": "bedroom-rulefit-interaction-2026-protocol",
+    "paper_id": "bedroom-rulefit-interaction-2026",
+    "resource_type": "研究协议",
+    "task": "卧室感觉预测中的主效应和交互",
+    "input": "卧室环境、衣着、代谢与主观票",
+    "output": "热感知预测及交互函数",
+    "scale": "41977 source_archive_records; 49 source_archive_cities; 5 source_archive_climate_zones; 5 analyzed_primary_factors",
+    "unit": "source_archive_records; source_archive_cities; source_archive_climate_zones; analyzed_primary_factors",
+    "quantities": [
+      {
+        "unit": "source_archive_records",
+        "value": 41977
+      },
+      {
+        "unit": "source_archive_cities",
+        "value": 49
+      },
+      {
+        "unit": "source_archive_climate_zones",
+        "value": 5
+      },
+      {
+        "unit": "analyzed_primary_factors",
+        "value": 5
+      }
+    ],
+    "origin": "中国热舒适数据库卧室子集",
+    "annotation": "总库数量与所选卧室记录分列",
+    "train_validation_test_split": "Bedroom filtering;resident/city/season holdouts proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Prediction error;H-statistic;ALE;two/three-factor interaction stability",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-02-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2025.116780",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2025.116780",
+    "reported_results": {},
+    "protocol_notes": "数据库总量41977条覆盖49城五气候区，实际建模取清洗后的卧室子集；两因子和三因子交互分别比较，总库规模与卧室有效样本各有单位。 按住户、城市与季节留出，固定特征与搜索预算，对照加性、RuleFit及带显式交互模型；在常见组合和稀有组合上分别报告误差及交互稳定性。",
+    "comparison_design": "按住户、城市与季节留出，固定特征与搜索预算，对照加性、RuleFit及带显式交互模型；在常见组合和稀有组合上分别报告误差及交互稳定性。"
+  },
+  {
+    "id": "shavadan-season-space-comfort-2026-protocol",
+    "paper_id": "shavadan-season-space-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "地下—地上及跨季节热感觉建模",
+    "input": "环境、个人参数与ASHRAE感觉票",
+    "output": "场景化热感觉类别",
+    "scale": "4 season_space_datasets; 6 model_families; 5 stratified_CV_folds",
+    "unit": "season_space_datasets; model_families; stratified_CV_folds",
+    "quantities": [
+      {
+        "unit": "season_space_datasets",
+        "value": 4
+      },
+      {
+        "unit": "model_families",
+        "value": 6
+      },
+      {
+        "unit": "stratified_CV_folds",
+        "value": 5
+      }
+    ],
+    "origin": "Dezful地下及地上夏冬现场",
+    "annotation": "分季节与空间；Optuna和分层CV",
+    "train_validation_test_split": "Five-fold stratified CV;cross-space/season tests proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Accuracy;Macro-F1;minority-class recall;calibration;PMV agreement",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-05-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117242",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117242",
+    "reported_results": {
+      "summer_aboveground_accuracy_approx": 0.89,
+      "summer_Shavadan_max_accuracy_approx": 0.69,
+      "winter_aboveground_accuracy_approx_range": [
+        0.75,
+        0.77
+      ]
+    },
+    "protocol_notes": "夏季地上最高准确率约0.89、Shavadan约0.69；冬季地上约0.75–0.77。各场景的响应分布和少数类表现分开记录。 固定每类样本数和搜索次数，比较场景内交叉验证、跨空间与跨季节迁移；联合报告Macro-F1、校准、各类召回及物理温度稳定性。",
+    "comparison_design": "固定每类样本数和搜索次数，比较场景内交叉验证、跨空间与跨季节迁移；联合报告Macro-F1、校准、各类召回及物理温度稳定性。"
+  },
+  {
+    "id": "rwi-teh-route-thermal-history-2026-protocol",
+    "paper_id": "rwi-teh-route-thermal-history-2026",
+    "resource_type": "研究协议",
+    "task": "地下连续空间的热历史模型",
+    "input": "连续路径环境、代谢与热感觉",
+    "output": "历史指标及RWI-TEH预测",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "交通—商业地下空间现场跟踪",
+    "annotation": "当前状态与相邻转场历史配对",
+    "train_validation_test_split": "Participant/complete-route holdout proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TSV RMSE;transition response;neutral-condition shift",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-05-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114494",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114494",
+    "reported_results": {},
+    "protocol_notes": "现场连续暴露同时包含温度、相对风速及湿度变化；理论、经验及历史修订是逐级模型。 按参与者与完整路径划分数据，固定当前环境输入，依次加入前序温差、持续时间及同向次数；联合评价TSV误差、转折延迟和路径外泛化。",
+    "comparison_design": "按参与者与完整路径划分数据，固定当前环境输入，依次加入前序温差、持续时间及同向次数；联合评价TSV误差、转折延迟和路径外泛化。"
+  },
+  {
+    "id": "pcs-temperature-ramp-coupling-2026-protocol",
+    "paper_id": "pcs-temperature-ramp-coupling-2026",
+    "resource_type": "研究协议",
+    "task": "局部供热与温度斜坡的耦合响应",
+    "input": "环境温度轨迹与局部辐射",
+    "output": "局部皮温、整体感觉和舒适",
+    "scale": "20 participants; 4 radiation_levels; 3 ambient_conditions",
+    "unit": "participants; radiation_levels; ambient_conditions",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 20
+      },
+      {
+        "unit": "radiation_levels",
+        "value": 4
+      },
+      {
+        "unit": "ambient_conditions",
+        "value": 3
+      }
+    ],
+    "origin": "气候舱人体实验",
+    "annotation": "皮温与整体主观投票分列",
+    "train_validation_test_split": "Repeated conditions;person-level trajectory holdout proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "OTSV;OTCV;local skin temperature;response delay",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-10-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114991",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114991",
+    "reported_results": {},
+    "protocol_notes": "20人、四档66.0–256.2W/m²辐射；14°C恒温、14→20°C升温、20→14°C降温，方向和局部强度分别记录。 固定总供热量，比较持续、分阶段与自适应局部供热；按人保留完整轨迹，记录舒适延迟、局部过热、整体投票及切换次数。",
+    "comparison_design": "固定总供热量，比较持续、分阶段与自适应局部供热；按人保留完整轨迹，记录舒适延迟、局部过热、整体投票及切换次数。"
+  },
+  {
+    "id": "walking-alliesthesia-heat-storage-2026-protocol",
+    "paper_id": "walking-alliesthesia-heat-storage-2026",
+    "resource_type": "研究协议",
+    "task": "步行路径的热愉悦与蓄热状态",
+    "input": "路径微气候、活动与前序暴露",
+    "output": "人体蓄热与舒适投票关系",
+    "scale": "51 participants; 3 seasons",
+    "unit": "participants; seasons",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 51
+      },
+      {
+        "unit": "seasons",
+        "value": 3
+      }
+    ],
+    "origin": "北京冬春夏现场步行",
+    "annotation": "动态环境与投票、蓄热状态对应",
+    "train_validation_test_split": "Person/season/route holdout proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TCV;heat storage W/m²;transition response;recovery",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-05-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114434",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114434",
+    "reported_results": {},
+    "protocol_notes": "研究共51名受试者，数据覆盖三个季节；热储存单位为W/m²，舒适投票与当前气象、前序暴露共同组织。 在同一路径固定站点条件，比较不同顺序及停留时间；按人和季节留出，记录蓄热轨迹、愉悦/舒适峰值、恢复时间和路线接受。",
+    "comparison_design": "在同一路径固定站点条件，比较不同顺序及停留时间；按人和季节留出，记录蓄热轨迹、愉悦/舒适峰值、恢复时间和路线接受。"
+  },
+  {
+    "id": "neck-ventilation-airflow-acceptability-2026-protocol",
+    "paper_id": "neck-ventilation-airflow-acceptability-2026",
+    "resource_type": "研究协议",
+    "task": "颈侧送风的局部响应与接受",
+    "input": "环境温度及颈侧送风",
+    "output": "局部皮温、热/风接受和不适",
+    "scale": "17 participants; 2 ambient_temperatures; 3 supply_velocities",
+    "unit": "participants; ambient_temperatures; supply_velocities",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 17
+      },
+      {
+        "unit": "ambient_temperatures",
+        "value": 2
+      },
+      {
+        "unit": "supply_velocities",
+        "value": 3
+      }
+    ],
+    "origin": "气候舱个性化送风实验",
+    "annotation": "连续皮温与多维问卷",
+    "train_validation_test_split": "Within-person temperature×velocity comparison",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Thermal sensation;airflow acceptance;thermal acceptance;local discomfort",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-10-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115109",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115109",
+    "reported_results": {},
+    "protocol_notes": "17人，26/30°C两环境与0/2/4m/s三送风速度；测量额、颊、颈、胸皮温，主观风感与整体热环境接受分列。 按人交叉比较温度和速度，保留部位响应与干涩评分；共同报告热接受、风接受、局部不适及装置功率，构建个体可接受操作区间。",
+    "comparison_design": "按人交叉比较温度和速度，保留部位响应与干涩评分；共同报告热接受、风接受、局部不适及装置功率，构建个体可接受操作区间。"
+  },
+  {
+    "id": "visual-office-vr-thermal-perception-2026-protocol",
+    "paper_id": "visual-office-vr-thermal-perception-2026",
+    "resource_type": "研究协议",
+    "task": "办公视觉质量与热感知",
+    "input": "三种办公室视觉版本与恒温暴露",
+    "output": "舒适、感觉、偏好及生理响应",
+    "scale": "30 participants; 3 visual_scenarios; 15 minutes_per_scenario; 5 subjective_interval_minutes",
+    "unit": "participants; visual_scenarios; minutes_per_scenario; subjective_interval_minutes",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 30
+      },
+      {
+        "unit": "visual_scenarios",
+        "value": 3
+      },
+      {
+        "unit": "minutes_per_scenario",
+        "value": 15
+      },
+      {
+        "unit": "subjective_interval_minutes",
+        "value": 5
+      }
+    ],
+    "origin": "VR与17°C/50%RH气候舱",
+    "annotation": "GCV/TSV/TPV/视觉偏好分列",
+    "train_validation_test_split": "Repeated visual exposures;order-balanced comparison proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "GCV;TSV;TPV;visual preference;skin temperature;heart rate",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-10-07; 2026-12",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115372",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115372",
+    "reported_results": {},
+    "protocol_notes": "30人，在17°C、50%RH舱内经历三个15分钟场景；每5分钟采集主观响应，视觉刺激与物理参数各自固定。 平衡场景顺序并按人留出，联合建模视觉质量、暴露时间和前序场景；分别评价主观效应、皮温/心率及跨场景校准。",
+    "comparison_design": "平衡场景顺序并按人留出，联合建模视觉质量、暴露时间和前序场景；分别评价主观效应、皮温/心率及跨场景校准。"
+  },
+  {
+    "id": "repeated-thermal-relief-bayesian-2026-protocol",
+    "paper_id": "repeated-thermal-relief-bayesian-2026",
+    "resource_type": "研究协议",
+    "task": "反复热缓解、愉悦与感知控制",
+    "input": "重复应激/缓解与控制条件",
+    "output": "感觉、愉悦、缓解及生理响应",
+    "scale": "60 participants; 8 sequences; 15 minutes_per_sequence",
+    "unit": "participants; sequences; minutes_per_sequence",
+    "quantities": [
+      {
+        "unit": "participants",
+        "value": 60
+      },
+      {
+        "unit": "sequences",
+        "value": 8
+      },
+      {
+        "unit": "minutes_per_sequence",
+        "value": 15
+      }
+    ],
+    "origin": "气候舱重复热环境实验",
+    "annotation": "主观体验与皮温/HRV分列",
+    "train_validation_test_split": "Repeated-person/sequence analysis;four lower/four higher control",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Sensation;pleasure;relief;skin temperature;HRV;posterior uncertainty",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-05-25; 2026-08-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114794",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114794",
+    "reported_results": {},
+    "protocol_notes": "60人、八个各15分钟的应激/缓解序列；四个低控制、四个高控制条件，序列属于同一人体实验内的重复。 保留人和序列层级，交叉比较缓解幅度、节奏与可控性；分别建模感觉、愉悦及缓解，记录后续选择与自适应控制偏好。",
+    "comparison_design": "保留人和序列层级，交叉比较缓解幅度、节奏与可控性；分别建模感觉、愉悦及缓解，记录后续选择与自适应控制偏好。"
+  },
+  {
+    "id": "thermoforce-free-forced-world-model-2026-protocol",
+    "paper_id": "thermoforce-free-forced-world-model-2026",
+    "resource_type": "研究协议",
+    "task": "可干预的热响应世界模型",
+    "input": "天气、历史温度及HVAC干预",
+    "output": "自由/受迫响应及MPC结果",
+    "scale": "195 trainable_operator_parameters; 3 closed_loop_windows; 14 days_per_control_window",
+    "unit": "trainable_operator_parameters; closed_loop_windows; days_per_control_window",
+    "quantities": [
+      {
+        "unit": "trainable_operator_parameters",
+        "value": 195
+      },
+      {
+        "unit": "closed_loop_windows",
+        "value": 3
+      },
+      {
+        "unit": "days_per_control_window",
+        "value": 14
+      }
+    ],
+    "origin": "REFIT、EnergyPlus成对模拟及BOPTEST",
+    "annotation": "同外部条件下匹配干预对",
+    "train_validation_test_split": "Validation/warmup selection;test scored once",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Forecast RMSE;effect sign/error;degree-hour discomfort;energy",
+    "baseline_protocol": "",
+    "budget": "Frozen Chronos-Bolt-small;CPU;1–3excitation days",
+    "version_date": "2026-07-04",
+    "official_url": "https://arxiv.org/abs/2607.03942",
+    "license_and_access": "",
+    "paper_url": "https://arxiv.org/abs/2607.03942",
+    "reported_results": {},
+    "protocol_notes": "REFIT用于实际温度预测，EnergyPlus提供成对干预，BOPTEST提供闭环评价；动作激励1–3天，三个两周控制窗口。",
+    "comparison_design": "固定被动骨干、激励天数和控制预算，比较单体协变量模型与自由/受迫分解；同时报告效果符号、干预误差、闭环越界和能耗。"
+  },
+  {
+    "id": "online-hvac-budgeted-projections-2026-protocol",
+    "paper_id": "online-hvac-budgeted-projections-2026",
+    "resource_type": "研究协议",
+    "task": "有限计算预算的舒适带优化",
+    "input": "热状态、合成扰动与价格",
+    "output": "预算约束控制输入",
+    "scale": "24 simulation_hours; 15 sampling_minutes; 20 comfort_lower_C; 24 comfort_upper_C",
+    "unit": "simulation_hours; sampling_minutes; comfort_lower_C; comfort_upper_C",
+    "quantities": [
+      {
+        "unit": "simulation_hours",
+        "value": 24
+      },
+      {
+        "unit": "sampling_minutes",
+        "value": 15
+      },
+      {
+        "unit": "comfort_lower_C",
+        "value": 20
+      },
+      {
+        "unit": "comfort_upper_C",
+        "value": 24
+      }
+    ],
+    "origin": "典型住宅模式的数值模拟",
+    "annotation": "温度带约束与目标跟踪分列",
+    "train_validation_test_split": "Matched synthetic day;solver-budget sweep",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Suboptimality;temperature violations;tracking error;energy;runtime",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-11-05",
+    "official_url": "https://arxiv.org/abs/2611.07777",
+    "license_and_access": "",
+    "paper_url": "https://arxiv.org/abs/2611.07777",
+    "reported_results": {},
+    "protocol_notes": "24小时合成住宅情景、15分钟采样，舒适温度带20–24°C；气象、占用、太阳和价格均为合成扰动。",
+    "comparison_design": "固定模型、初值及扰动，扫描迭代数和墙钟预算；同时报告目标次优性、越界幅度/时长、跟踪误差及能耗。"
+  },
+  {
+    "id": "hierarchical-llm-action-mask-comfort-2026-protocol",
+    "paper_id": "hierarchical-llm-action-mask-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "语义动作掩码与舒适控制",
+    "input": "楼宇状态、运行知识和动作集合",
+    "output": "动作掩码及RL控制",
+    "scale": "7 office_zones",
+    "unit": "office_zones",
+    "quantities": [
+      {
+        "unit": "office_zones",
+        "value": 7
+      }
+    ],
+    "origin": "实楼数据校准的建筑模拟",
+    "annotation": "状态相关可行动作与控制回报",
+    "train_validation_test_split": "Calibrated multi-zone simulation;mask ablations proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "PPD;electricity;action coverage;sample efficiency",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "2026-03-27",
+    "official_url": "https://arxiv.org/abs/2603.26050",
+    "license_and_access": "",
+    "paper_url": "https://arxiv.org/abs/2603.26050",
+    "reported_results": {},
+    "protocol_notes": "七区办公楼的传感及占用资料用于校准模拟，评价包含PPD及耗电；模拟评价与原始现场资料角色分列。",
+    "comparison_design": "保持语言模型、RL及训练交互预算一致，比较固定/状态相关掩码；按扰动与占用变化评价探索效率、可行动作覆盖、PPD和费用。"
+  },
+  {
+    "id": "thermollm-rolling-spatial-comfort-2026-protocol",
+    "paper_id": "thermollm-rolling-spatial-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "空间语义和滚动历史驱动控制",
+    "input": "空间图、滚动状态、气象和占用",
+    "output": "校验后的五区设定点",
+    "scale": "5 zones; 10 action_dimensions; 15 decision_minutes; 75 planning_minutes; 10 history_steps; 6 climate_season_scenarios",
+    "unit": "zones; action_dimensions; decision_minutes; planning_minutes; history_steps; climate_season_scenarios",
+    "quantities": [
+      {
+        "unit": "zones",
+        "value": 5
+      },
+      {
+        "unit": "action_dimensions",
+        "value": 10
+      },
+      {
+        "unit": "decision_minutes",
+        "value": 15
+      },
+      {
+        "unit": "planning_minutes",
+        "value": 75
+      },
+      {
+        "unit": "history_steps",
+        "value": 10
+      },
+      {
+        "unit": "climate_season_scenarios",
+        "value": 6
+      }
+    ],
+    "origin": "EnergyPlus/Sinergym五区办公楼",
+    "annotation": "动作来源、范围校验与回退逐步记录",
+    "train_validation_test_split": "Shared scenarios/models;graph/history ablations",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "PMV violations;energy;latency;tokens;fallback;action-application rate",
+    "baseline_protocol": "",
+    "budget": "TOPSIS energy/comfort weights0.5/0.5;v2November5",
+    "version_date": "2026-06-22",
+    "official_url": "https://github.com/inkwik/ThermoLLM",
+    "license_and_access": "",
+    "paper_url": "https://arxiv.org/abs/2606.22911",
+    "reported_results": {},
+    "protocol_notes": "五区十维动作、15分钟步长、75分钟规划、10步历史，在六气候季节情景评价；TOPSIS的能耗/PMV越界各占0.5权重。",
+    "comparison_design": "固定模型和总调用预算，消融空间图、历史长度及规划时域；分项报告PMV越界、耗电、时延、回退率及实际语言模型动作采用率。"
+  },
+  {
+    "id": "held-action-counterfactual-thermal-baseline-2026-protocol",
+    "paper_id": "held-action-counterfactual-thermal-baseline-2026",
+    "resource_type": "研究协议",
+    "task": "热惯性与占用预测驱动的舒适控制",
+    "input": "历史环境、占用活动与FCU动作",
+    "output": "保持动作热基线、分支动作及闭环轨迹",
+    "scale": "7 office_zones; 4 modes_per_FCU; 3 table2_seeds; 2 data_center_zones",
+    "unit": "office_zones; modes_per_FCU; table2_seeds; data_center_zones",
+    "quantities": [
+      {
+        "unit": "office_zones",
+        "value": 7
+      },
+      {
+        "unit": "modes_per_FCU",
+        "value": 4
+      },
+      {
+        "unit": "table2_seeds",
+        "value": 3
+      },
+      {
+        "unit": "data_center_zones",
+        "value": 2
+      }
+    ],
+    "origin": "河北办公室现场资料校准模拟；芝加哥气候数据中心模拟",
+    "annotation": "办公室占用加权PMV/PPD；数据中心设备温度带",
+    "train_validation_test_split": "Simulation-based comparison;Table2 mean±std over3seeds",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "PPD%;absolute PMV;energy kWh;action fluctuation;prediction error",
+    "baseline_protocol": "",
+    "budget": "Matched IEWM for MPC/CAL;office PMV inputs RH40%,clo0.63,air0.15m/s",
+    "version_date": "2026-11-25",
+    "official_url": "https://arxiv.org/abs/2611.33764",
+    "license_and_access": "Paper CC BY4.0;SemiBuildingSim and Sinergym study protocols.",
+    "paper_url": "https://arxiv.org/abs/2611.33764",
+    "reported_results": {
+      "Table2_CAL_energy_kWh_mean": 138.03,
+      "Table2_CAL_energy_kWh_std": 2.99,
+      "Table2_CAL_PPD_percent_mean": 7.08,
+      "Table2_CAL_PPD_percent_std": 0.12
+    },
+    "protocol_notes": "SemiBuildingSim七区办公室采用占用加权PMV/PPD，表2以三个种子汇总；CAL为138.03±2.99kWh、PPD7.08±0.12%。Sinergym两区数据中心使用20–26°C设备运行带。",
+    "comparison_design": "固定世界模型、训练步数和扰动，交叉比较保持动作基线、普通历史编码及TD目标；逐项记录占用预测误差、PPD、kWh和风机模式变化，再扫描时域与平滑权重。"
+  },
+  {
+    "id": "hydraulic-coupling-radiator-mpc-2026-protocol",
+    "paper_id": "hydraulic-coupling-radiator-mpc-2026",
+    "resource_type": "研究协议",
+    "task": "多区散热器水力平衡与舒适带控制",
+    "input": "分区温度、阀位、供回水温度与扰动",
+    "output": "联合供水/分区设定点及舒适带轨迹",
+    "scale": "6 modeled_zones; 5 control_inputs; 15 sampling_minutes; 15 horizon_steps",
+    "unit": "modeled_zones; control_inputs; sampling_minutes; horizon_steps",
+    "quantities": [
+      {
+        "unit": "modeled_zones",
+        "value": 6
+      },
+      {
+        "unit": "control_inputs",
+        "value": 5
+      },
+      {
+        "unit": "sampling_minutes",
+        "value": 15
+      },
+      {
+        "unit": "horizon_steps",
+        "value": 15
+      }
+    ],
+    "origin": "荷兰Rensen实楼模型、模拟与现场两夜比较",
+    "annotation": "温度带偏差按区与采样点累计，最大偏差另列",
+    "train_validation_test_split": "Numerical paired comparisons;field controllers on consecutive May nights",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Sampled violation sum K;maximum deviation K;supply-temperature sum;realized objective",
+    "baseline_protocol": "",
+    "budget": "Common weights;15min×15steps;EKF warm-up about4days in simulation",
+    "version_date": "2026-09-08",
+    "official_url": "https://arxiv.org/abs/2609.08708",
+    "license_and_access": "Paper CC BY-NC-ND4.0;Rensen building study protocol.",
+    "paper_url": "https://arxiv.org/abs/2609.08708",
+    "reported_results": {
+      "simulation_violation_sum_K": 34.31,
+      "simulation_benchmark_sums_K": [
+        70.9,
+        47.22
+      ],
+      "field_violation_sum_K": 4.8,
+      "field_benchmark_sum_K": 18.2
+    },
+    "protocol_notes": "建筑模型含六区、五个控制输入；MPC采样15分钟、预测15步。仿真越界偏差求和34.31K，对照70.90/47.22K；现场连续两夜比较为4.8/18.2K，分别保留天气与初态。",
+    "comparison_design": "固定阀门权限、控制权重、观测器和暖机流程，比较水力耦合与标称流量模型；将模拟配对轨迹与现场逐夜结果分列，同时报告采样偏差和、最大偏差及供水温度序列。"
+  },
+  {
+    "id": "urban-day-night-utci-pareto-2026-protocol",
+    "paper_id": "urban-day-night-utci-pareto-2026",
+    "resource_type": "研究协议",
+    "task": "街谷几何、植被及材料的昼夜热环境优化",
+    "input": "街谷几何、树木、材料参数及天气",
+    "output": "三目标Pareto解与交互式参数探索",
+    "scale": "2 validation_streets; 3 sensor_height_m; 5 measurement_interval_minutes; 50 initial_LHS_designs; 10 independent_BO_runs; 50000 candidates_per_iteration",
+    "unit": "validation_streets; sensor_height_m; measurement_interval_minutes; initial_LHS_designs; independent_BO_runs; candidates_per_iteration",
+    "quantities": [
+      {
+        "unit": "validation_streets",
+        "value": 2
+      },
+      {
+        "unit": "sensor_height_m",
+        "value": 3
+      },
+      {
+        "unit": "measurement_interval_minutes",
+        "value": 5
+      },
+      {
+        "unit": "initial_LHS_designs",
+        "value": 50
+      },
+      {
+        "unit": "independent_BO_runs",
+        "value": 10
+      },
+      {
+        "unit": "candidates_per_iteration",
+        "value": 50000
+      }
+    ],
+    "origin": "Braunschweig两街观测、UT&C模拟及GP代理",
+    "annotation": "气温在2m模拟；UTCI按1.1m人体高度组织；观测为3m",
+    "train_validation_test_split": "July–October2021 field validation;heat-event optimization;new canyon/event holdout proposed",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "T_peak;T_night minimum after hottest day;UTCI_peak;hypervolume;temperature/RH RMSE",
+    "baseline_protocol": "",
+    "budget": "50LHS initial;BO min50/max500 iterations;50000candidate pool;illustrative144physical calls",
+    "version_date": "2026-09-22",
+    "official_url": "https://github.com/Rebwalter/ReSpaceInteraction",
+    "license_and_access": "Paper CC BY4.0;author repository supplies interactive notebook and input/output table;visualization resources at the author repository.",
+    "paper_url": "https://arxiv.org/abs/2609.25953",
+    "reported_results": {},
+    "protocol_notes": "两条街道的2021年7–10月观测用于模型评价，传感器高3m、采样5分钟；优化含50个LHS初始设计、十次独立运行和每轮50000个候选。示例等预算比较采用144次物理评价。",
+    "comparison_design": "共享天气、方位、物理评价次数及超体积参考点，比较自适应采样与LHS；按完整热事件和街谷留出，联合展示三指标、代理不确定度、水分情景和建设成本。"
+  },
+  {
+    "id": "comfort-tail-risk-boundary-guard-2026-protocol",
+    "paper_id": "comfort-tail-risk-boundary-guard-2026",
+    "resource_type": "研究协议",
+    "task": "随机出行与预测误差下的住宅舒适约束",
+    "input": "住宅热状态、占用、预测、旅行及储能状态",
+    "output": "投影后的热泵/储能动作与风险分项",
+    "scale": "2024 case_study_year; 1 sampling_hours; 5 controllers; 5 learned_controller_seeds; 20 occupied_lower_C; 24 occupied_upper_C; 16 away_lower_C; 28 away_upper_C",
+    "unit": "case_study_year; sampling_hours; controllers; learned_controller_seeds; occupied_lower_C; occupied_upper_C; away_lower_C; away_upper_C",
+    "quantities": [
+      {
+        "unit": "case_study_year",
+        "value": 2024
+      },
+      {
+        "unit": "sampling_hours",
+        "value": 1
+      },
+      {
+        "unit": "controllers",
+        "value": 5
+      },
+      {
+        "unit": "learned_controller_seeds",
+        "value": 5
+      },
+      {
+        "unit": "occupied_lower_C",
+        "value": 20
+      },
+      {
+        "unit": "occupied_upper_C",
+        "value": 24
+      },
+      {
+        "unit": "away_lower_C",
+        "value": 16
+      },
+      {
+        "unit": "away_upper_C",
+        "value": 28
+      }
+    ],
+    "origin": "Wellington气象与新西兰出行调查拟合的住宅模拟",
+    "annotation": "温度带偏差、EV离家SoC及费用分列",
+    "train_validation_test_split": "Year-long degraded-forecast comparison;matched travel/forecast ablations",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Comfort h/yr;degree-hour/day;empirical chance rate;EV target days;NZD",
+    "baseline_protocol": "",
+    "budget": "TableIV learned5seeds;ablationstress15seeds is a separate configuration",
+    "version_date": "2026-10-18",
+    "official_url": "https://arxiv.org/abs/2610.25151",
+    "license_and_access": "Official arXiv paper;climate/travel access retains original providers.",
+    "paper_url": "https://arxiv.org/abs/2610.25151",
+    "reported_results": {
+      "DRCC_SAC_comfort_h_per_year": 103,
+      "rule_comfort_h_per_year": 329,
+      "DRCC_SAC_degree_hour_per_day": 0.137,
+      "rule_degree_hour_per_day": 0.394,
+      "DRCC_SAC_annual_NZD": 3266,
+      "rule_annual_NZD": 3575
+    },
+    "protocol_notes": "Wellington2024年逐小时模拟比较五控制器，学习控制器汇总五种子；有人20–24°C、离家16–28°C。退化预测下DRCC-SAC越界103h/yr、0.137°C·h/day，费用3266NZD；规则基线329h/yr、0.394°C·h/day、3575NZD。",
+    "comparison_design": "固定旅行序列、预测误差和功率范围，交叉消融预算收紧、对抗增强与动作投影；分别记录越界时数、度时、超预算概率、EV目标及费用，并区分训练含投影和仅部署投影。"
+  },
+  {
+    "id": "infrared-fan-ac-nv-2026-protocol",
+    "paper_id": "infrared-fan-ac-nv-2026",
+    "resource_type": "研究协议",
+    "task": "风扇辅助空调/自然通风中的热感觉预测",
+    "input": "红外皮温、身体关键点与空调/自然通风模式",
+    "output": "热感觉TSV",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "TSV prediction; keypoint success; sensing time",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114599",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114599",
+    "reported_results": "",
+    "protocol_notes": "空调与自然通风模式分别评价TSV，关键皮温区域随运行模式变化。比较可按人员和时段分组，并将关键点提取成功率、分类性能与测量时间联合报告；SHAP用于描述模型归因。",
+    "comparison_design": "空调与自然通风模式分别评价TSV，关键皮温区域随运行模式变化。比较可按人员和时段分组，并将关键点提取成功率、分类性能与测量时间联合报告；SHAP用于描述模型归因。"
+  },
+  {
+    "id": "lda-autoencoder-comfort-2026-protocol",
+    "paper_id": "lda-autoencoder-comfort-2026",
+    "resource_type": "研究协议",
+    "task": "小样本个人热感觉迁移",
+    "input": "公共热舒适数据、源个体分组与个人适应数据",
+    "output": "个人热感觉分类",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Personal prediction error; target-label budget; grouped holdout",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-04",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114325",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114325",
+    "reported_results": "",
+    "protocol_notes": "LDA分组、自编码表示与个人适应分别记录拟合数据和目标反馈量。可固定目标个体标签预算，比较公共表示、相近源组选择和个人更新，再以整人及时间留出评价。",
+    "comparison_design": "LDA分组、自编码表示与个人适应分别记录拟合数据和目标反馈量。可固定目标个体标签预算，比较公共表示、相近源组选择和个人更新，再以整人及时间留出评价。"
+  },
+  {
+    "id": "dynamic-emotion-generalization-2026-protocol",
+    "paper_id": "dynamic-emotion-generalization-2026",
+    "resource_type": "研究协议",
+    "task": "动态条件下的跨人热感觉建模",
+    "input": "生理、情绪、环境与温度变化方向",
+    "output": "个人及陌生人员热感觉预测",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Personal/new-person prediction; modality contribution; feedback cost",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-03-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114210",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114210",
+    "reported_results": "",
+    "protocol_notes": "个人模型与陌生人员模型分别评价，情绪、生理和温度变化方向作为独立输入组。比较可记录情绪反馈的获得时点和成本，再以整人留出及输入消融分析各模态贡献。",
+    "comparison_design": "个人模型与陌生人员模型分别评价，情绪、生理和温度变化方向作为独立输入组。比较可记录情绪反馈的获得时点和成本，再以整人留出及输入消融分析各模态贡献。"
+  },
+  {
+    "id": "facial-thermal-acoustic-2026-protocol",
+    "paper_id": "facial-thermal-acoustic-2026",
+    "resource_type": "研究协议",
+    "task": "面部表情与热—声交互舒适",
+    "input": "面部动作单元、温度与声压条件",
+    "output": "七级声热舒适",
+    "scale": "6 temperature settings; 9 sound-pressure settings; 7 comfort levels",
+    "unit": "temperature settings; sound-pressure settings; comfort levels",
+    "quantities": [
+      {
+        "unit": "temperature settings",
+        "value": 6
+      },
+      {
+        "unit": "sound-pressure settings",
+        "value": 9
+      },
+      {
+        "unit": "comfort levels",
+        "value": 7
+      }
+    ],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Thermal-acoustic comfort; person/condition holdout",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "首次上线: 2025-12-19 · 发表／会期: 2026-02-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.114154",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.114154",
+    "reported_results": "",
+    "protocol_notes": "气候室设置六档温度和九档声压，面部动作单元用于七级声热舒适预测。比较可分别报告总体舒适、热感觉和声舒适，并按人员及温度—声压组合留出。",
+    "comparison_design": "气候室设置六档温度和九档声压，面部动作单元用于七级声热舒适预测。比较可分别报告总体舒适、热感觉和声舒适，并按人员及温度—声压组合留出。"
+  },
+  {
+    "id": "copula-ac-switch-intent-2026-protocol",
+    "paper_id": "copula-ac-switch-intent-2026",
+    "resource_type": "研究协议",
+    "task": "热感觉到空调启动意图的概率建模",
+    "input": "多系统生理信号及热感觉估计",
+    "output": "空调启动意图及提前/滞后风险",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Intention calibration; false/missed activations; control outcomes",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-08-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.114786",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.114786",
+    "reported_results": "",
+    "protocol_notes": "热感觉预测、开机意图和启动时间风险属于三个评价层。比较可固定可见输入与预测提前量，分别记录概率校准、误启动和漏启动，再在控制试验中联合观察舒适与电耗。",
+    "comparison_design": "热感觉预测、开机意图和启动时间风险属于三个评价层。比较可固定可见输入与预测提前量，分别记录概率校准、误启动和漏启动，再在控制试验中联合观察舒适与电耗。"
+  },
+  {
+    "id": "hothumid-tsv-hsv-transfer-2026-protocol",
+    "paper_id": "hothumid-tsv-hsv-transfer-2026",
+    "resource_type": "研究协议",
+    "task": "湿热夏季的运行模式分层及迁移",
+    "input": "湿热地区环境、人体参数及运行模式",
+    "output": "独立的TSV与湿感觉预测",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "湿热夏季自然通风与空调现场",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Sensation error; humidity-sensation error; transfer label budget",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-01-15",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2025.113947",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2025.113947",
+    "reported_results": "",
+    "protocol_notes": "分别报告热感觉与湿感觉的输出尺度、错误率和类别分布。共享夏季现场样本，对照自然通风与空调输入组合，再按人员、建筑和地区留出，观察MLP迁移所需的目标标签预算。",
+    "comparison_design": "分别报告热感觉与湿感觉的输出尺度、错误率和类别分布。共享夏季现场样本，对照自然通风与空调输入组合，再按人员、建筑和地区留出，观察MLP迁移所需的目标标签预算。"
+  },
+  {
+    "id": "elder-scale-catboost-hho-2026-protocol",
+    "paper_id": "elder-scale-catboost-hho-2026",
+    "resource_type": "研究协议",
+    "task": "老年热感觉量表比较与优化建模",
+    "input": "老年人多量表反馈与客观环境/人体参数",
+    "output": "量表关联与热感觉预测",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "老年人七级、VAS与色温量表实验",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Scale-specific error; repeatability; calibration; tuning budget",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-12-01",
+    "official_url": "https://doi.org/10.1016/j.buildenv.2026.115325",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.buildenv.2026.115325",
+    "reported_results": "",
+    "protocol_notes": "将七级、VAS和色温量表的范围及转换规则随误差列出。固定人员划分与HHO搜索预算，比较量表重复性、客观变量关联和CatBoost预测；按年龄与个体反应差异检查校准。",
+    "comparison_design": "将七级、VAS和色温量表的范围及转换规则随误差列出。固定人员划分与HHO搜索预算，比较量表重复性、客观变量关联和CatBoost预测；按年龄与个体反应差异检查校准。"
+  },
+  {
+    "id": "mixedmode-humid-tsv-tpv-2026-protocol",
+    "paper_id": "mixedmode-humid-tsv-tpv-2026",
+    "resource_type": "研究协议",
+    "task": "湿热混合运行建筑的可解释人体预测",
+    "input": "教学楼环境、个体特征与空调/风扇/通风模式",
+    "output": "TSV与TPV",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "印度湿热气候混合运行教学楼",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Sensation/preference error; mode transfer; attribution stability",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-12",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.118298",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.118298",
+    "reported_results": "",
+    "protocol_notes": "将TSV与TPV作为独立目标，按间歇空调、风扇及自然通风组织测试。共享特征和调参预算，对照紧凑输入与完整输入，再以整人、日期和建筑留出评价模型迁移及解释稳定性。",
+    "comparison_design": "将TSV与TPV作为独立目标，按间歇空调、风扇及自然通风组织测试。共享特征和调参预算，对照紧凑输入与完整输入，再以整人、日期和建筑留出评价模型迁移及解释稳定性。"
+  },
+  {
+    "id": "exercise-badminton-feedback-2026-protocol",
+    "paper_id": "exercise-badminton-feedback-2026",
+    "resource_type": "研究协议",
+    "task": "高代谢活动中的热感觉与舒适",
+    "input": "运动场环境、活动与预测时可用反馈",
+    "output": "独立的热感觉与舒适类别",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "厦门自然通风羽毛球训练场馆",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Classification performance; person/venue transfer; feedback burden",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117373",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117373",
+    "reported_results": "",
+    "protocol_notes": "按预测时刻列出运动前后主观反馈的可用性，固定贝叶斯调参预算。热感觉与舒适分别报告十折、整人和整场馆评价；比较有反馈与仅环境/活动输入的精度及用户负担。",
+    "comparison_design": "按预测时刻列出运动前后主观反馈的可用性，固定贝叶斯调参预算。热感觉与舒适分别报告十折、整人和整场馆评价；比较有反馈与仅环境/活动输入的精度及用户负担。"
+  },
+  {
+    "id": "poms-facial-mood-hvac-2026-protocol",
+    "paper_id": "poms-facial-mood-hvac-2026",
+    "resource_type": "研究协议",
+    "task": "面部情绪代理到心理自适应控制",
+    "input": "面部图像、POMS参照、环境及设备状态",
+    "output": "情绪、舒适估计与HVAC设定点",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "POMS参照的面部情绪与空调调节",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "POMS agreement; comfort votes; action frequency; measured electricity",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-06-01",
+    "official_url": "https://doi.org/10.1016/j.enbuild.2026.117402",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.enbuild.2026.117402",
+    "reported_results": "",
+    "protocol_notes": "沿面部情绪估计、POMS一致性、热感觉映射和设定点动作逐层评价。固定天气、设备和人员反馈预算，联合记录情绪识别、舒适投票、动作频率与实测电耗，再按人员及日期比较适应。",
+    "comparison_design": "沿面部情绪估计、POMS一致性、热感觉映射和设定点动作逐层评价。固定天气、设备和人员反馈预算，联合记录情绪识别、舒适投票、动作频率与实测电耗，再按人员及日期比较适应。"
+  },
+  {
+    "id": "urban-sequence-causal-2026-protocol",
+    "paper_id": "urban-sequence-causal-2026",
+    "resource_type": "研究协议",
+    "task": "动态空间序列与心理生理响应",
+    "input": "步行路线、暴露顺序、生理与主观反馈",
+    "output": "顺序响应、结构路径与中介效应",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "哈尔滨架空建筑/遮阴/日照步行序列",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Exposure-response trajectories; path/mediation estimates; order sensitivity",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2026-09-15",
+    "official_url": "https://doi.org/10.1016/j.scs.2026.107611",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.scs.2026.107611",
+    "reported_results": "",
+    "protocol_notes": "将空间先后预测、结构路径和中介效应分别组织，并记录各自的暴露定义与调整变量。固定路线站点后改变顺序和停留时间，比较热浪及遮阴情景中的生理响应、心理预期与完整热感觉轨迹。",
+    "comparison_design": "将空间先后预测、结构路径和中介效应分别组织，并记录各自的暴露定义与调整变量。固定路线站点后改变顺序和停留时间，比较热浪及遮阴情景中的生理响应、心理预期与完整热感觉轨迹。"
+  },
+  {
+    "id": "pythermalcomfort-2020-protocol",
+    "paper_id": "pythermalcomfort-2020",
+    "resource_type": "研究协议",
+    "task": "传统热舒适指标计算基线",
+    "input": "带单位的环境、衣着、代谢及标准选项",
+    "output": "PMV/PPD、自适应及相关物理量",
+    "scale": "",
+    "unit": "",
+    "quantities": [],
+    "origin": "模型适用范围依具体指标",
+    "annotation": "",
+    "train_validation_test_split": "",
+    "generalization_split": "",
+    "leakage_control": "",
+    "metrics": "Reference-case agreement; numerical stability; batch computation cost",
+    "baseline_protocol": "",
+    "budget": "",
+    "version_date": "发表／会期: 2020-07",
+    "official_url": "https://doi.org/10.1016/j.softx.2020.100578",
+    "license_and_access": "",
+    "paper_url": "https://doi.org/10.1016/j.softx.2020.100578",
+    "reported_results": "",
+    "protocol_notes": "以2020软件论文为版本起点，随结果记录库版本、函数、标准选项及输入单位。用相同环境和人体参数交叉计算PMV/PPD、自适应指标与参考算例，检查边界输入、数值一致性和批量处理成本。",
+    "comparison_design": "以2020软件论文为版本起点，随结果记录库版本、函数、标准选项及输入单位。用相同环境和人体参数交叉计算PMV/PPD、自适应指标与参考算例，检查边界输入、数值一致性和批量处理成本。"
+  }
+]
